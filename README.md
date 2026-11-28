@@ -80,6 +80,8 @@ Frontend memakai HTML, CSS, dan JavaScript tanpa framework. Domain dan hosting a
 
 SEO situs AJIEEB sendiri mencakup judul dan deskripsi unik, canonical, Open Graph, data terstruktur Organization dan WebSite di beranda, sitemap.xml, serta robots.txt. Konten halaman menjelaskan layanan, cakupan, harga, contoh demo, dan kontak secara spesifik.
 
+`llms.txt` di root situs merangkum AJIEEB dan menautkan halaman utama dalam format Markdown yang diusulkan komunitas untuk membantu agen AI memahami struktur situs. File ini bukan pengganti sitemap/robots dan tidak menjamin agen AI bisa mengakses situs. InfinityFree gratis menerapkan pemeriksaan browser yang dapat memblokir permintaan otomatis.
+
 Selesaikan verifikasi properti di Google Search Console, kirim sitemap.xml, lalu pantau status pengindeksan. Metadata dan sitemap membantu mesin pencari memahami/menemukan situs, tetapi tidak menjamin halaman diindeks atau mendapat posisi tertentu. Search Console untuk AJIEEB sendiri berbeda dari jasa penyiapan Search Console bagi klien.
 
 ## Dokumentasi dan catatan perubahan

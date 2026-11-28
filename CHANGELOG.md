@@ -4,6 +4,11 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-11-29 — Ringkasan situs untuk agen AI
+- **Ditambahkan:** `llms.txt` berformat Markdown dengan H1, ringkasan AJIEEB, rincian paket, batas klaim, dan tautan halaman utama.
+- **Diperjelas:** file ini merupakan proposal komunitas, bukan pengganti SEO/sitemap dan bukan jaminan akses bot; proteksi browser InfinityFree gratis tetap dapat memblokir crawler otomatis.
+- **Dokumen terkait:** [llms.txt](llms.txt), [README](README.md), [roadmap](docs/ROADMAP.md).
+
 ### 2026-11-25 — Peta lokasi AJIEEB
 - **Ditambahkan:** sematan Google Maps pada halaman Kontak dengan judul iframe yang aksesibel dan tata letak responsif.
 - **Dioptimalkan:** iframe memakai `loading="lazy"` dan ruangnya dicadangkan agar peta di bawah konten awal tidak membebani render awal atau menggeser tata letak.

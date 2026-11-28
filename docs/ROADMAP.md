@@ -25,6 +25,7 @@ Roadmap ini adalah urutan kerja yang disarankan. Item dapat disesuaikan saat inf
 - [x] Tambahkan judul dan deskripsi unik, canonical, metadata Open Graph, `sitemap.xml`, dan `robots.txt` untuk SEO AJIEEB.
 - [x] Perjelas isi dan cuplikan setiap halaman untuk layanan website UMKM, cakupan nasional, harga, demo, dan kontak.
 - [x] Tambahkan data terstruktur Organization dan WebSite di beranda tanpa mengarang alamat kantor, ulasan, atau profil sosial.
+- [x] Tambahkan `llms.txt` Markdown di root dengan ringkasan usaha dan tautan tujuh halaman.
 - [x] Tambahkan file verifikasi HTML Google Search Console di root situs: `google38392546284992d2.html`.
 - [x] Perbaiki kontras teks sekunder, kurangi CSS ikon yang tidak dipakai, dan hilangkan unduhan Google Fonts pada jalur awal.
 - [x] Sajikan foto Unsplash dalam ukuran responsif dan kompresi yang sesuai; pertahankan prioritas tinggi untuk foto hero.
