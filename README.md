@@ -68,19 +68,21 @@ Portofolio awal berisi 20 demo konsep untuk bisnis makanan/minuman. Tampilkan se
 
 ## Struktur frontend
 
-- `index.html` â€” halaman Beranda.
-- `layanan.html`, `contoh.html`, `harga.html`, `tentang.html`, `faq.html`, `kontak.html` â€” enam halaman lainnya.
-- `css/styles.css` â€” gaya visual dan layout responsif.
-- `js/main.js` â€” menu mobile dan perilaku ringan.
-- Rancangan tampilan dan arsitektur: [`docs/DESIGN_AND_FRONTEND.md`](docs/DESIGN_AND_FRONTEND.md)
+- `public/` berisi file situs yang dipublikasikan; workflow mengunggah isinya ke root `htdocs/`.
+- `public/index.html` adalah Beranda; enam halaman lainnya sejajar di folder yang sama agar URL tetap sederhana.
+- `public/css/` dan `public/js/` berisi stylesheet, font ikon, dan JavaScript antarmuka.
+- `public/robots.txt`, `public/sitemap.xml`, `public/llms.txt`, serta file verifikasi Search Console menjadi file root situs setelah deploy.
+- `docs/` hanya untuk dokumentasi internal dan tidak diunggah ke hosting.
+- Workflow: [deploy.yml](.github/workflows/deploy.yml).
+- Rancangan tampilan dan arsitektur: [DESIGN_AND_FRONTEND.md](docs/DESIGN_AND_FRONTEND.md).
 
-Frontend memakai HTML, CSS, dan JavaScript tanpa framework. Domain dan hosting aktif. Search Console menunggu verifikasi manual pemilik. Tawk.to terpasang di seluruh halaman dan skripnya dimuat setelah render awal. Peta lokasi AJIEEB tersedia pada halaman Kontak dan dimuat secara lazy.
+Frontend memakai HTML, CSS, dan JavaScript tanpa framework.
 
 ## SEO untuk website AJIEEB
 
 SEO situs AJIEEB sendiri mencakup judul dan deskripsi unik, canonical, Open Graph, data terstruktur Organization dan WebSite di beranda, sitemap.xml, serta robots.txt. Konten halaman menjelaskan layanan, cakupan, harga, contoh demo, dan kontak secara spesifik.
 
-`llms.txt` di root situs merangkum AJIEEB dan menautkan halaman utama dalam format Markdown yang diusulkan komunitas untuk membantu agen AI memahami struktur situs. File ini bukan pengganti sitemap/robots dan tidak menjamin agen AI bisa mengakses situs. InfinityFree gratis menerapkan pemeriksaan browser yang dapat memblokir permintaan otomatis.
+`public/llms.txt` (diterbitkan sebagai `/llms.txt`) merangkum AJIEEB dan menautkan halaman utama dalam format Markdown yang diusulkan komunitas untuk membantu agen AI memahami struktur situs. File ini bukan pengganti sitemap/robots dan tidak menjamin agen AI bisa mengakses situs. InfinityFree gratis menerapkan pemeriksaan browser yang dapat memblokir permintaan otomatis.
 
 Selesaikan verifikasi properti di Google Search Console, kirim sitemap.xml, lalu pantau status pengindeksan. Metadata dan sitemap membantu mesin pencari memahami/menemukan situs, tetapi tidak menjamin halaman diindeks atau mendapat posisi tertentu. Search Console untuk AJIEEB sendiri berbeda dari jasa penyiapan Search Console bagi klien.
 

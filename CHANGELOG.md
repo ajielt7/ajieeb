@@ -4,41 +4,47 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-11-29 - Pemisahan berkas publik dari dokumentasi proyek
+- **Diubah:** halaman HTML, CSS, JavaScript, sitemap, robots, llms.txt, dan file verifikasi dipindahkan ke `public/`.
+- **Diubah:** GitHub Actions hanya mengunggah isi `public/` ke root `htdocs/`, sehingga URL publik dan lokasi file SEO tetap di root situs.
+- **Alasan:** memisahkan source website dari dokumentasi dan konfigurasi repositori agar folder proyek rapi dan dokumen internal tidak ikut diterbitkan.
+- **Dokumen terkait:** [struktur frontend](docs/DESIGN_AND_FRONTEND.md), [README](README.md), [workflow deploy](.github/workflows/deploy.yml).
+
 ### 2026-11-29 — Ringkasan situs untuk agen AI
 - **Ditambahkan:** `llms.txt` berformat Markdown dengan H1, ringkasan AJIEEB, rincian paket, batas klaim, dan tautan halaman utama.
 - **Diperjelas:** file ini merupakan proposal komunitas, bukan pengganti SEO/sitemap dan bukan jaminan akses bot; proteksi browser InfinityFree gratis tetap dapat memblokir crawler otomatis.
-- **Dokumen terkait:** [llms.txt](llms.txt), [README](README.md), [roadmap](docs/ROADMAP.md).
+- **Dokumen terkait:** [llms.txt](public/llms.txt), [README](README.md), [roadmap](docs/ROADMAP.md).
 
 ### 2026-11-25 — Peta lokasi AJIEEB
 - **Ditambahkan:** sematan Google Maps pada halaman Kontak dengan judul iframe yang aksesibel dan tata letak responsif.
 - **Dioptimalkan:** iframe memakai `loading="lazy"` dan ruangnya dicadangkan agar peta di bawah konten awal tidak membebani render awal atau menggeser tata letak.
 - **Diperbarui:** metadata Kontak dan dokumentasi menyebut peta lokasi AJIEEB.
-- **Dokumen terkait:** [halaman Kontak](kontak.html), [stylesheet](css/styles.css), [README](README.md), [roadmap](docs/ROADMAP.md).
+- **Dokumen terkait:** [halaman Kontak](public/kontak.html), [stylesheet](public/css/styles.css), [README](README.md), [roadmap](docs/ROADMAP.md).
 
 ### 2026-11-25 — Live chat Tawk.to
 - **Ditambahkan:** widget Tawk.to AJIEEB pada semua halaman melalui satu pemuat bersama di JavaScript.
 - **Dioptimalkan:** skrip pihak ketiga baru diminta setelah halaman selesai dimuat dan browser idle (atau jeda 2,5 detik pada browser tanpa `requestIdleCallback`).
 - **Alasan:** menyediakan kanal live chat tanpa menambah skrip pada jalur render awal.
-- **Dokumen terkait:** [JavaScript](js/main.js), [README](README.md), [roadmap](docs/ROADMAP.md).
+- **Dokumen terkait:** [JavaScript](public/js/main.js), [README](README.md), [roadmap](docs/ROADMAP.md).
 
 ### 2026-11-25 — Penguatan SEO situs AJIEEB
 - **Diperjelas:** judul, deskripsi, cuplikan Open Graph, dan pengantar tiap halaman menyebut layanan website UMKM, cakupan, paket/harga, demo, serta kontak dengan lebih spesifik.
 - **Ditambahkan:** data terstruktur Organization dan WebSite pada beranda, hanya memakai fakta usaha yang tersedia.
 - **Diperbarui:** README dan roadmap mencatat domain aktif dan status SEO/GSC yang sebenarnya; verifikasi Search Console dan pengiriman sitemap tetap langkah manual.
 - **Alasan:** membantu mesin pencari dan calon pelanggan memahami isi situs tanpa klaim peringkat atau hasil yang dijamin.
-- **Dokumen terkait:** [halaman situs](../index.html), [README](README.md), [roadmap](docs/ROADMAP.md).
+- **Dokumen terkait:** [halaman situs](public/index.html), [README](README.md), [roadmap](docs/ROADMAP.md).
 
 ### 2026-11-25 — Rantai render awal dan font ikon
 - **Diubah:** gaya kritis header/hero kini inline, stylesheet lengkap dipreload nonblocking, dan animasi reveal tidak lagi menunda hero atau judul halaman.
 - **Diubah:** font ikon Font Awesome dimuat setelah halaman tampil, memakai `font-display: swap`, sambil mempertahankan ikon CDN dan subset glyph yang dipakai.
 - **Alasan:** menanggapi laporan rantai CSS-ke-font dan penundaan render LCP yang masih muncul setelah optimasi awal.
-- **Dokumen terkait:** [stylesheet](css/styles.css), [font ikon](css/icon-fonts.css), [JavaScript](js/main.js), [rancangan frontend](docs/DESIGN_AND_FRONTEND.md), [roadmap](docs/ROADMAP.md).
+- **Dokumen terkait:** [stylesheet](public/css/styles.css), [font ikon](public/css/icon-fonts.css), [JavaScript](public/js/main.js), [rancangan frontend](docs/DESIGN_AND_FRONTEND.md), [roadmap](docs/ROADMAP.md).
 
 ### 2026-11-25 — Perbaikan temuan Lighthouse/PageSpeed
 - **Diubah:** teks sekunder berkontras rendah digelapkan; Google Fonts diganti font sistem; stylesheet Font Awesome penuh diganti subset ikon yang digunakan, dengan file font CDN memakai `font-display: swap`.
 - **Dioptimalkan:** gambar Unsplash memakai `srcset`/`sizes` dan kualitas 72; gambar hero tetap diprioritaskan untuk LCP.
 - **Alasan:** menanggapi laporan kontras, CSS tak terpakai, pemblokiran render/font, keterlambatan LCP, dan ukuran gambar yang melebihi ukuran tampil.
-- **Dokumen terkait:** [stylesheet](css/styles.css), [halaman HTML](index.html), [rancangan frontend](docs/DESIGN_AND_FRONTEND.md), [roadmap](docs/ROADMAP.md).
+- **Dokumen terkait:** [stylesheet](public/css/styles.css), [halaman HTML](public/index.html), [rancangan frontend](docs/DESIGN_AND_FRONTEND.md), [roadmap](docs/ROADMAP.md).
 
 ### 2026-11-25 — File verifikasi Google Search Console
 - **Ditambahkan:** `google38392546284992d2.html` di root repositori agar workflow menempatkannya pada root situs AJIEEB.
@@ -49,24 +55,24 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 - **Ditambahkan:** canonical dan Open Graph unik pada tujuh halaman, serta `sitemap.xml` dan `robots.txt`.
 - **Diperjelas:** SEO ini untuk website AJIEEB sendiri; implementasi Search Console dan pengiriman sitemap menunggu situs tayang dan domain terverifikasi. URL `ajieeb.gt.tc` masih rencana dan harus disesuaikan bila alamat akhir berubah.
 - **Alasan:** menyiapkan penemuan serta pemahaman halaman AJIEEB oleh mesin pencari, terpisah dari layanan SEO yang ditawarkan kepada klien.
-- **Dokumen terkait:** [README](README.md), [roadmap](docs/ROADMAP.md), [sitemap](sitemap.xml), [robots](robots.txt).
+- **Dokumen terkait:** [README](README.md), [roadmap](docs/ROADMAP.md), [sitemap](public/sitemap.xml), [robots](public/robots.txt).
 
 ### 2026-11-25 — Penyempurnaan ruang, tipografi, dan visual
 - **Diubah:** jarak kosong vertikal dirapatkan, teks kecil dinaikkan agar terbaca, dan judul pemasaran diringkas.
 - **Ditambahkan:** foto ilustrasi lebih menonjol pada halaman Layanan, FAQ, dan Kontak; ikon layanan dan poin manfaat diperkuat.
 - **Alasan:** menyesuaikan rancangan dengan arahan pemilik agar lebih visual, jelas, dan nyaman dibaca.
-- **Dokumen terkait:** [stylesheet](css/styles.css), [rancangan frontend](docs/DESIGN_AND_FRONTEND.md).
+- **Dokumen terkait:** [stylesheet](public/css/styles.css), [rancangan frontend](docs/DESIGN_AND_FRONTEND.md).
 
 ### 2026-11-25 — Website dipecah menjadi tujuh halaman
 - **Diubah:** struktur satu halaman dengan tujuh bagian diganti menjadi tujuh dokumen HTML terpisah: Beranda, Layanan, Contoh, Harga, Tentang, FAQ, dan Kontak.
 - **Diubah:** navigasi bersama, konten, harga paket, struktur file, dan dokumentasi diselaraskan ke rancangan tujuh halaman standar.
 - **Alasan:** pemilik menginginkan tiap bagian menjadi halaman tersendiri.
-- **Dokumen terkait:** [halaman Beranda](index.html), [rancangan frontend](docs/DESIGN_AND_FRONTEND.md), [ringkasan proyek](docs/PROJECT_BRIEF.md), [draf konten](docs/WEBSITE_DRAFT.md), [README](README.md).
+- **Dokumen terkait:** [halaman Beranda](public/index.html), [rancangan frontend](docs/DESIGN_AND_FRONTEND.md), [ringkasan proyek](docs/PROJECT_BRIEF.md), [draf konten](docs/WEBSITE_DRAFT.md), [README](README.md).
 
 ### 2026-11-25 — Animasi antarmuka ringan
 - **Ditambahkan:** animasi reveal saat scroll dengan jeda ringan pada kelompok kartu serta gerak halus pada aksen hero.
 - **Diperhatikan:** animasi menghormati preferensi `prefers-reduced-motion`; konten tetap terlihat jika JavaScript tidak berjalan.
-- **Dokumen terkait:** [stylesheet](css/styles.css), [JavaScript](js/main.js), [rancangan frontend](docs/DESIGN_AND_FRONTEND.md).
+- **Dokumen terkait:** [stylesheet](public/css/styles.css), [JavaScript](public/js/main.js), [rancangan frontend](docs/DESIGN_AND_FRONTEND.md).
 
 ### 2026-11-25 — Fondasi tampilan dan frontend
 - **Ditambahkan:** halaman awal `index.html`, stylesheet responsif, dan JavaScript ringan untuk menu mobile/tahun footer.

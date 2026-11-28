@@ -21,6 +21,7 @@ Roadmap ini adalah urutan kerja yang disarankan. Item dapat disesuaikan saat inf
 ## 3. Bangun situs
 
 - [x] Buat struktur HTML semantik awal.
+- [x] Pisahkan file publik ke `public/` dan atur workflow agar hanya isi folder publik yang diunggah ke `htdocs`.
 - [x] Buat stylesheet responsif dan interaksi JavaScript seperlunya.
 - [x] Tambahkan judul dan deskripsi unik, canonical, metadata Open Graph, `sitemap.xml`, dan `robots.txt` untuk SEO AJIEEB.
 - [x] Perjelas isi dan cuplikan setiap halaman untuk layanan website UMKM, cakupan nasional, harga, demo, dan kontak.

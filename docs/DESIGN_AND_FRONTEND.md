@@ -18,51 +18,57 @@
 
 | Halaman | File | Tujuan |
 |---|---|---|
-| Beranda | `index.html` | Pesan utama dan ringkasan layanan |
-| Layanan | `layanan.html` | Manfaat, materi, dan alur kerja |
-| Contoh | `contoh.html` | Demo konsep dengan tautan |
-| Harga | `harga.html` | Paket dasar dan pilihan tambahan |
-| Tentang | `tentang.html` | Profil dan cara kerja |
-| FAQ | `faq.html` | Menjawab pertanyaan umum |
-| Kontak | `kontak.html` | CTA WhatsApp |
+| Beranda | `public/index.html` | Pesan utama dan ringkasan layanan |
+| Layanan | `public/layanan.html` | Manfaat, materi, dan alur kerja |
+| Contoh | `public/contoh.html` | Demo konsep dengan tautan |
+| Harga | `public/harga.html` | Paket dasar dan pilihan tambahan |
+| Tentang | `public/tentang.html` | Profil dan cara kerja |
+| FAQ | `public/faq.html` | Menjawab pertanyaan umum |
+| Kontak | `public/kontak.html` | CTA WhatsApp |
 
 ## Struktur file
 
+`public/` adalah sumber berkas yang diterbitkan; workflow menyalin isinya ke `htdocs/` agar URL publik tetap sama. Dokumentasi proyek tidak ikut diunggah.
+
 ```text
 AJIEEB/
-├── index.html             # Beranda
-├── layanan.html           # Layanan
-├── contoh.html            # Demo portofolio
-├── harga.html             # Paket dan harga
-├── tentang.html           # Tentang AJIEEB
-├── faq.html               # Pertanyaan umum
-├── kontak.html            # Kontak WhatsApp
-├── css/
-│   └── styles.css         # Token desain, komponen, dan breakpoint responsif
-├── js/
-│   └── main.js            # Menu mobile dan tahun footer
-├── docs/
-│   ├── DESIGN_AND_FRONTEND.md
-│   ├── PROJECT_BRIEF.md
-│   ├── ROADMAP.md
-│   └── WEBSITE_DRAFT.md
-├── README.md
-└── CHANGELOG.md
+|-- .github/workflows/deploy.yml
+|-- docs/
+|   |-- DESIGN_AND_FRONTEND.md
+|   |-- PROJECT_BRIEF.md
+|   |-- ROADMAP.md
+|   `-- WEBSITE_DRAFT.md
+|-- public/
+|   |-- index.html
+|   |-- layanan.html
+|   |-- contoh.html
+|   |-- harga.html
+|   |-- tentang.html
+|   |-- faq.html
+|   |-- kontak.html
+|   |-- robots.txt
+|   |-- sitemap.xml
+|   |-- llms.txt
+|   |-- google38392546284992d2.html
+|   |-- css/
+|   `-- js/
+|-- README.md
+`-- CHANGELOG.md
 ```
 
 ## Pembagian kode
 
 - Setiap file HTML halaman memakai elemen semantik (`header`, `nav`, `main`, `section`, `article`, `footer`), metadata dasar, teks alternatif gambar, dan tautan yang dapat dipahami.
-- `css/styles.css` mengelompokkan variabel warna/ukuran, header dan tombol, hero, layanan, portofolio, harga, tentang/FAQ/kontak, lalu breakpoint.
-- `js/main.js` menangani navigasi menu pada layar kecil, reveal saat scroll, dan tahun footer. Tidak ada backend atau framework.
+- `public/css/styles.css` mengelompokkan variabel warna/ukuran, header dan tombol, hero, layanan, portofolio, harga, tentang/FAQ/kontak, lalu breakpoint.
+- `public/js/main.js` menangani navigasi menu pada layar kecil, reveal saat scroll, tahun footer, dan pemuatan tertunda Tawk.to. Tidak ada backend atau framework.
 - Tautan konsultasi menggunakan WhatsApp. Formulir tidak ditampilkan karena belum ada backend penerima pesan.
 
 ## Integrasi yang menunggu konfigurasi
 
-- **Tawk.to:** belum aktif; tambahkan snippet resmi setelah akun/properti dibuat.
+- **Tawk.to:** terpasang di semua halaman dan dimuat tertunda setelah render awal.
 - **Google Maps:** lokasi publik AJIEEB ditampilkan di halaman Kontak melalui iframe responsif `loading="lazy"`; pada situs klien peta hanya ditambahkan bila alamat/lokasi publik diberikan.
 - **Google Search Console:** penyiapan memerlukan domain/properti yang sudah aktif dan akses dari pemilik situs.
-- **Hosting dan Cloudflare:** domain gratis, hosting, DNS, dan SSL harus diverifikasi kompatibilitasnya sebelum situs diterbitkan.
+- **Hosting dan Cloudflare:** domain dan hosting aktif; konfigurasi Cloudflare mengikuti dukungan DNS/SSL penyedia.
 
 ## Batas klaim dan materi
 
