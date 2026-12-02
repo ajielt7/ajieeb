@@ -4,6 +4,12 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-03 ? Perombakan hero Beranda
+- **Diubah:** headline kini langsung menjelaskan jasa pembuatan website untuk UMKM; deskripsi menyebut landing page secara alami bersama manfaat, harga, cakupan paket, dan estimasi.
+- **Diperbarui:** tata letak hero, hierarki CTA, ringkasan paket, bingkai foto, dan penyesuaian ponsel; URL halaman serta jalur gambar tetap sama.
+- **Alasan:** membuat layanan utama cepat dipahami pengunjung dan memperjelas relevansi halaman untuk pencarian website UMKM tanpa menjejalkan kata kunci.
+- **Dokumen terkait:** [Beranda](public/index.html), [stylesheet](public/css/styles.css).
+
 ### 2026-11-29 - Pemisahan berkas publik dari dokumentasi proyek
 - **Diubah:** halaman HTML, CSS, JavaScript, sitemap, robots, llms.txt, dan file verifikasi dipindahkan ke `public/`.
 - **Diubah:** GitHub Actions hanya mengunggah isi `public/` ke root `htdocs/`, sehingga URL publik dan lokasi file SEO tetap di root situs.
