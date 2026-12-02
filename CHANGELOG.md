@@ -4,6 +4,12 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-03 ? Hero future simple AJIEEB
+- **Diubah:** hero memakai palet navy, cyan, dan lime; headline dipersingkat menjadi ?Usahamu. Naik kelas.? dengan keterangan layanan singkat.
+- **Diringkas:** informasi harga ditampilkan pada satu badge; detail halaman dan waktu dibuat chip pendek, CTA disederhanakan.
+- **Dipertahankan:** metadata SEO tetap menjelaskan jasa pembuatan website UMKM dan landing page secara alami.
+- **Dokumen terkait:** [Beranda](public/index.html), [stylesheet](public/css/styles.css).
+
 ### 2026-12-03 ? Perombakan hero Beranda
 - **Diubah:** headline kini langsung menjelaskan jasa pembuatan website untuk UMKM; deskripsi menyebut landing page secara alami bersama manfaat, harga, cakupan paket, dan estimasi.
 - **Diperbarui:** tata letak hero, hierarki CTA, ringkasan paket, bingkai foto, dan penyesuaian ponsel; URL halaman serta jalur gambar tetap sama.
