@@ -4,6 +4,11 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-03 - Navbar mengambang di atas hero
+- **Diubah:** header menjadi panel gradien mengambang di atas hero, sehingga tidak lagi menyisakan baris ruang di bawah navbar.
+- **Disesuaikan:** jarak atas dan tinggi hero beranda serta hero halaman lain agar konten tetap terbaca dan tidak tertutup panel, termasuk di layar ponsel.
+- **Dokumen terkait:** halaman [Beranda](public/index.html), [stylesheet](public/css/styles.css).
+
 ### 2026-12-03 - Perbaikan strip bawah navbar
 - **Diperbaiki:** garis pemisah di bawah navbar kini berupa strip gradien berwarna penuh setinggi 8 piksel agar tersambung ke hero tanpa celah putih.
 - **Diterapkan:** konsisten pada stylesheet bersama dan CSS awal tujuh halaman.
