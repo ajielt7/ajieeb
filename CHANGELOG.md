@@ -4,6 +4,10 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-04 - Penyesuaian SEO beranda berdasarkan Search Console
+- **Kata kunci utama:** “jasa pembuatan website UMKM”; judul dan H1 kini menyebut layanan dengan lugas.
+- **Harga dan isi hasil pencarian:** judul menyertakan harga mulai Rp300.000; deskripsi merangkum paket tujuh halaman, kanal kontak, dan jangkauan layanan.
+
 ### 2026-12-04 - Meningkatkan kontras nomor langkah
 - **Diperjelas:** nomor pada kartu proses halaman Tentang kini memakai teks hijau tua di atas latar lime agar mudah terlihat.
 
