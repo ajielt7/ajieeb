@@ -4,6 +4,9 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-04 - Meningkatkan kontras nomor langkah
+- **Diperjelas:** nomor pada kartu proses halaman Tentang kini memakai teks hijau tua di atas latar lime agar mudah terlihat.
+
 ### 2026-12-04 - Melengkapi ikon Font Awesome
 - **Diperbaiki:** ikon tahap pengerjaan, bahan usaha, dan panah yang sebelumnya kosong kini memiliki pemetaan glyph Font Awesome yang sesuai.
 
