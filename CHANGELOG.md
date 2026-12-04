@@ -4,6 +4,10 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-04 - Perbaikan teks dan gambar halaman
+- **Diperbaiki:** karakter rentang waktu, tanda kutip, hak cipta, dan pemisah yang sebelumnya tampil sebagai teks mojibake.
+- **Diperjelas:** gambar halaman Tentang selalu mengisi bingkai secara responsif tanpa menyisakan bidang kosong.
+
 ### 2026-12-04 - Perombakan halaman Harga, Tentang, dan FAQ
 - **Diselaraskan:** ketiga halaman memakai navbar mengambang dan footer double wave yang sama dengan beranda; tautan halaman aktif diperbaiki.
 - **Dirombak:** hero tiap halaman diperjelas, paket harga mendapat hierarki harga dan kartu pilihan tambahan yang lebih kuat, Tentang mendapat tata letak cerita/proses yang lebih visual, dan FAQ memakai daftar akordeon yang lebih mudah dipindai.
