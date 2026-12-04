@@ -4,6 +4,10 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-04 - Klarifikasi paket SEO dan Google Search Console
+- **Ditetapkan:** tambahan Rp100.000 mencakup SEO dasar per halaman sekaligus bantuan Google Search Console; bukan dua biaya terpisah.
+- **Diselaraskan:** halaman Harga, FAQ, ringkasan LLM, README, dan dokumen brief/draf menyebut total Rp400.000 untuk paket dasar plus kedua layanan tambahan.
+
 ### 2026-12-04 - Penyesuaian SEO beranda berdasarkan Search Console
 - **Kata kunci utama:** “jasa pembuatan website UMKM”; judul dan H1 kini menyebut layanan dengan lugas.
 - **Harga dan isi hasil pencarian:** judul menyertakan harga mulai Rp300.000; deskripsi merangkum paket tujuh halaman, kanal kontak, dan jangkauan layanan.

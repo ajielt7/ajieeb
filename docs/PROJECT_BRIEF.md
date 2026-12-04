@@ -78,15 +78,15 @@ Pemilik atau pengelola UMKM yang membutuhkan kehadiran online dan ingin memahami
 - **Ikon:** Font Awesome melalui CDN. Gunakan gaya ikon yang konsisten, sertakan label/nama aksesibel untuk tombol, dan sembunyikan ikon dekoratif dari pembaca layar bila sesuai.
 - Periksa syarat penggunaan penyedia ketika memilih aset. Untuk gambar penting, hindari ketergantungan pada URL eksternal yang bisa berubah; pertimbangkan menyimpan aset secara lokal bila diizinkan dan cocok dengan alur publikasi.
 
-## Rancangan layanan dan ketentuan awal
+## Layanan dan ketentuan saat ini
 
-Rancangan berikut berasal dari keputusan pemilik dan masih perlu dirapikan sebelum dipublikasikan sebagai harga/paket final.
+Cakupan dan harga berikut mengikuti keputusan terbaru pemilik. Ketersediaan layanan gratis tetap bergantung pada penyedia.
 
-### Paket dasar (rancangan harga)
+### Paket dan harga yang disepakati
 
-- **Harga paket dasar: Rp300.000.** Harga ini masih rancangan sementara sampai pemilik menetapkannya sebagai harga publik.
+- **Harga paket dasar: Rp300.000.**
 - Cakupan paket dasar: website **tujuh halaman HTML terpisah** (Beranda, Layanan, Contoh, Harga, Tentang, FAQ, Kontak); publikasi menggunakan subdomain gratis InfinityFree jika tersedia/kompatibel; pengelolaan kode melalui GitHub; konfigurasi Cloudflare sesuai dukungan; integrasi Tawk.to live chat dan Google Maps.
-- **Opsi tambahan: Rp100.000.** Klien memilih salah satu: (a) SEO dasar per halaman, atau (b) bantuan penyiapan/verifikasi properti Google Search Console. Paket dasar ditambah salah satu opsi berjumlah **Rp400.000**.
+- **Paket tambahan SEO + Google Search Console: Rp100.000.** Biaya ini mencakup SEO dasar per halaman serta bantuan penyiapan/verifikasi properti dan penjelasan dasar Google Search Console. Total bersama paket dasar adalah **Rp400.000**.
 - Teks dapat disusun AJIEEB atau disediakan klien. Foto/gambar disediakan klien; pencarian atau pembuatan gambar oleh AJIEEB dikenakan biaya tambahan yang disepakati.
 - Maksimal dua putaran revisi. Bagian/halaman, fitur, atau pekerjaan di luar daftar ini menjadi biaya tambahan setelah disetujui klien.
 - Paket mengandalkan tingkatan/layanan gratis bila tersedia. Domain khusus, upgrade hosting, layanan berbayar, atau biaya pihak ketiga tidak termasuk dalam Rp300.000 dan harus disetujui sebelum dibeli.
@@ -111,7 +111,7 @@ Rancangan berikut berasal dari keputusan pemilik dan masih perlu dirapikan sebel
 - Estimasi pengerjaan: **3–7 hari**, dihitung setelah materi, akses, dan persetujuan yang diperlukan sudah lengkap. Perubahan cakupan atau keterlambatan materi dapat mengubah jadwal.
 - Saat menawarkan SEO/Search Console, jelaskan kepada klien bahwa Search Console membantu memantau informasi performa penelusuran; penyiapannya sendiri bukan jaminan peringkat atau trafik. Edukasi singkat tentang cara membaca laporan termasuk bagian penting dari opsi Search Console.
 - Perawatan ringan terutama untuk memeriksa atau memperbaiki error sederhana. Pekerjaan berat meliputi penambahan kode/fitur baru dalam jumlah berarti, dan harus diperkirakan serta disepakati terpisah sebelum mulai.
-- Jika klien menginginkan kedua opsi sekaligus, cakupan dan harga gabungannya perlu disepakati sebelum pekerjaan dimulai; jangan mengasumsikan bahwa pilihan ganda termasuk dalam Rp100.000.
+- Cakupan Rp100.000 mencakup kedua layanan di atas sebagai satu paket; pekerjaan SEO lanjutan, konten, atau fitur di luar cakupan dasar dibahas dan ditawarkan terpisah.
 
 ### Pembagian peran platform
 

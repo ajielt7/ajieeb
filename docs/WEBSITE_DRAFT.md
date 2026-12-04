@@ -88,12 +88,12 @@ Termasuk:
 - Maksimal dua putaran revisi.
 - Perkiraan pengerjaan 3–7 hari setelah materi dan persetujuan lengkap.
 
-### Pilih satu tambahan — Rp100.000
+### Paket tambahan SEO + Google Search Console — Rp100.000
 
-- **SEO dasar per halaman**, atau
-- **Penyiapan Google Search Console** dan penjelasan dasar cara melihat laporan performa.
+- **SEO dasar per halaman** (judul, deskripsi, heading, serta teks alternatif yang relevan).
+- **Bantuan penyiapan Google Search Console** dan penjelasan dasar cara melihat laporan performa.
 
-Paket dasar ditambah satu pilihan: **Rp400.000**. Jika ingin kedua tambahan, harga dan cakupannya dibicarakan terpisah.
+Paket dasar Rp300.000 + paket tambahan SEO dan Google Search Console Rp100.000 = **Rp400.000**.
 
 SEO dasar membantu menyiapkan informasi halaman untuk mesin pencari; tidak menjamin posisi hasil pencarian atau jumlah pengunjung. Search Console membantu melihat data performa penelusuran setelah Google mengumpulkannya; hasil tidak selalu langsung tersedia.
 
@@ -119,7 +119,7 @@ AJIEEB (Ajiz Web) menyediakan jasa pembuatan website untuk UMKM di seluruh Indon
 Perkiraan 3–7 hari setelah materi, akses, dan persetujuan yang diperlukan lengkap. Perubahan cakupan atau keterlambatan materi dapat memengaruhi jadwal.
 
 ### Apakah harga Rp300.000 sudah termasuk SEO?
-Belum. Paket dasar Rp300.000. Kamu dapat memilih SEO dasar per halaman atau bantuan penyiapan Google Search Console sebagai tambahan Rp100.000. Jika ingin keduanya, hubungi AJIEEB untuk kesepakatan terpisah.
+Belum. Paket dasar Rp300.000. Tambahan Rp100.000 sudah mencakup SEO dasar per halaman dan bantuan penyiapan Google Search Console. Totalnya Rp400.000.
 
 ### Apakah website memakai domain dan hosting gratis?
 Paket dirancang memakai subdomain dan hosting gratis bila tersedia serta kompatibel. Ketersediaan dan keberlanjutan layanan mengikuti penyedianya. Domain khusus atau upgrade berbayar tidak termasuk.

@@ -1,4 +1,4 @@
-﻿# AJIEEB â€” Ajiz Web
+# AJIEEB â€” Ajiz Web
 
 AJIEEB (Ajiz Web) adalah proyek website untuk memperkenalkan dan menawarkan jasa pembuatan website bagi UMKM. Tujuan awalnya adalah membuat situs yang profesional, sederhana, mudah dipahami, dan nyaman digunakan di ponsel maupun komputer.
 
@@ -58,9 +58,9 @@ Website standar terdiri dari tujuh halaman HTML terpisah:
 - Jadikan praktik umum perusahaan teknologi besar sebagai inspirasi untuk kesederhanaan dan konsistensi; jangan menyalin logo, materi, atau desain khas pihak lain.
 - Jangan membuat klaim harga, hasil, portofolio, atau kemampuan yang belum dapat dibuktikan.
 
-## Rancangan layanan awal
+## Layanan dan harga saat ini
 
-Rancangan paket dasar saat ini Rp300.000 untuk tujuh halaman standar. Klien dapat memilih satu opsi tambahan seharga Rp100.000: SEO dasar per halaman atau bantuan penyiapan Google Search Console. Total paket dengan satu opsi tambahan adalah Rp400.000. Rincian dan batas cakupan ada di [`docs/PROJECT_BRIEF.md`](docs/PROJECT_BRIEF.md). Harga serta ketersediaan layanan gratis perlu dikonfirmasi sebelum dipublikasikan. Perawatan ringan dirancang Rp150.000 per hari kerja; pekerjaan berat perlu penawaran dan kesepakatan terpisah.
+Paket dasar Rp300.000 mencakup tujuh halaman standar. Satu tambahan Rp100.000 sudah mencakup SEO dasar per halaman dan bantuan penyiapan Google Search Console, sehingga totalnya Rp400.000. Rincian dan batas cakupan ada di [`docs/PROJECT_BRIEF.md`](docs/PROJECT_BRIEF.md). Harga mengikuti keputusan pemilik; ketersediaan layanan gratis tetap mengikuti penyedia. Perawatan ringan dirancang Rp150.000 per hari kerja; pekerjaan berat perlu penawaran dan kesepakatan terpisah.
 
 AJIEEB melayani UMKM di seluruh Indonesia. Website ditujukan agar terjangkau dengan layanan gratis bila tersedia; jangan menjanjikan akses selamanya karena hosting dan subdomain gratis mengikuti ketersediaan serta ketentuan penyedia. Estimasi pembuatan 3â€“7 hari setelah materi dan persetujuan lengkap. Kontak WhatsApp: 083172527880.
 
