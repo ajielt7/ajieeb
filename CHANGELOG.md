@@ -4,6 +4,10 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-05 - Melengkapi data organisasi untuk Search Console
+- **Ditambahkan:** logo AJIEEB sebagai `image` dan `logo`, serta cakupan layanan Indonesia pada structured data.
+- **Catatan:** alamat tidak diisi karena belum ada alamat publik yang dikonfirmasi; properti Organization tetap valid tanpa alamat.
+
 ### 2026-12-04 - Memperbaiki lebar kolom halaman Harga
 - **Diperbaiki:** jarak internal kartu paket dasar diperkecil; kolom isi bertumpuk saat ruang kartu tidak cukup agar judul tidak terpecah sempit.
 - **Dirapikan:** panel paket tambahan mengikuti tinggi kontennya.
