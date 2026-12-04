@@ -4,6 +4,9 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-04 - Melengkapi ikon Font Awesome
+- **Diperbaiki:** ikon tahap pengerjaan, bahan usaha, dan panah yang sebelumnya kosong kini memiliki pemetaan glyph Font Awesome yang sesuai.
+
 ### 2026-12-04 - Perbaikan teks dan gambar halaman
 - **Diperbaiki:** karakter rentang waktu, tanda kutip, hak cipta, dan pemisah yang sebelumnya tampil sebagai teks mojibake.
 - **Diperjelas:** gambar halaman Tentang selalu mengisi bingkai secara responsif tanpa menyisakan bidang kosong.
