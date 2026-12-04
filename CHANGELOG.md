@@ -4,6 +4,9 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-05 - Menambahkan alamat AJIEEB
+- **Diperbarui:** alamat Cimekar, Kecamatan Cileunyi, Kabupaten Bandung, Jawa Barat 40623 dicantumkan pada data Organization dan halaman Kontak.
+
 ### 2026-12-05 - Melengkapi data organisasi untuk Search Console
 - **Ditambahkan:** logo AJIEEB sebagai `image` dan `logo`, serta cakupan layanan Indonesia pada structured data.
 - **Catatan:** alamat tidak diisi karena belum ada alamat publik yang dikonfirmasi; properti Organization tetap valid tanpa alamat.
