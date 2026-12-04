@@ -4,6 +4,10 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-04 - Memperbaiki lebar kolom halaman Harga
+- **Diperbaiki:** jarak internal kartu paket dasar diperkecil; kolom isi bertumpuk saat ruang kartu tidak cukup agar judul tidak terpecah sempit.
+- **Dirapikan:** panel paket tambahan mengikuti tinggi kontennya.
+
 ### 2026-12-04 - Menyatukan tampilan paket harga
 - **Diatur ulang:** paket dasar dan paket tambahan SEO + Google Search Console tampil berdampingan di layar lebar, lalu bertumpuk di layar kecil.
 - **Diperjelas:** biaya tambahan Rp100.000 mencakup kedua layanan; total paket lengkap Rp400.000.

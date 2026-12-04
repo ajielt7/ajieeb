@@ -307,8 +307,9 @@ h2 { font-size: clamp(36px, 4.5vw, 54px); font-weight: 800; line-height: 1.08; }
 .addon-card-includes p { min-height: 0 !important; margin: 0; color: var(--ink-soft); font-size: 13px; line-height: 1.55; }
 .addon-card-includes strong { color: var(--green-dark); }
 .pricing-offer-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(320px, .8fr); align-items: stretch; gap: clamp(18px, 2.6vw, 34px); }
-.pricing-offer-grid > .pricing-page-grid { height: 100%; }
-.pricing-addon-panel { padding: clamp(22px, 3vw, 34px); border: 1px solid var(--line); border-radius: 18px; background: radial-gradient(ellipse at 88% 8%, rgba(187,231,199,.36), transparent 38%), linear-gradient(145deg, #f8fbf5, #eff6ef 68%, #fbf4ec); }
+.pricing-offer-grid > .pricing-page-grid { height: 100%; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: clamp(18px, 2vw, 28px); container-type: inline-size; }
+.pricing-page-grid .pricing-copy h2 { font-size: clamp(34px, 4.2vw, 54px); line-height: 1.02; }
+.pricing-addon-panel { align-self: start; padding: clamp(22px, 3vw, 34px); border: 1px solid var(--line); border-radius: 18px; background: radial-gradient(ellipse at 88% 8%, rgba(187,231,199,.36), transparent 38%), linear-gradient(145deg, #f8fbf5, #eff6ef 68%, #fbf4ec); }
 .pricing-addon-panel > .eyebrow { margin-bottom: 9px; }
 .pricing-addon-panel h2 { font-size: clamp(34px, 4vw, 50px); line-height: .98; }
 .pricing-addon-panel h2 span { color: var(--green); }
@@ -318,6 +319,11 @@ h2 { font-size: clamp(36px, 4.5vw, 54px); font-weight: 800; line-height: 1.08; }
 .pricing-total-note { display: flex; align-items: flex-start; gap: 8px; margin: 13px 2px 0; color: var(--ink-soft); font-size: 12px; line-height: 1.45; }
 .pricing-total-note i { margin-top: 3px; color: var(--green); }
 .pricing-total-note strong { color: var(--green-dark); }
+@container (max-width: 560px) {
+  .pricing-page-grid .pricing-copy, .pricing-page-grid .price-card { grid-column: 1 / -1; }
+  .pricing-page-grid .pricing-copy { padding: 26px 25px 13px; }
+  .pricing-page-grid .price-card { margin: 0 18px 20px; }
+}
 .addon-card > .eyebrow { margin: 18px 0 7px; font-size: 12px; }
 .addon-card h3 { margin: 0; font: 800 20px var(--font-display); }
 .addon-card p:not(.eyebrow) { min-height: 60px; color: var(--ink-soft); font-size: 12px; }
