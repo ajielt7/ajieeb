@@ -4,6 +4,10 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-04 - Menyatukan tampilan paket harga
+- **Diatur ulang:** paket dasar dan paket tambahan SEO + Google Search Console tampil berdampingan di layar lebar, lalu bertumpuk di layar kecil.
+- **Diperjelas:** biaya tambahan Rp100.000 mencakup kedua layanan; total paket lengkap Rp400.000.
+
 ### 2026-12-04 - Klarifikasi paket SEO dan Google Search Console
 - **Ditetapkan:** tambahan Rp100.000 mencakup SEO dasar per halaman sekaligus bantuan Google Search Console; bukan dua biaya terpisah.
 - **Diselaraskan:** halaman Harga, FAQ, ringkasan LLM, README, dan dokumen brief/draf menyebut total Rp400.000 untuk paket dasar plus kedua layanan tambahan.
