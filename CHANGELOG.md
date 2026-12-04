@@ -4,6 +4,237 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-04 - Perombakan halaman Harga, Tentang, dan FAQ
+- **Diselaraskan:** ketiga halaman memakai navbar mengambang dan footer double wave yang sama dengan beranda; tautan halaman aktif diperbaiki.
+- **Dirombak:** hero tiap halaman diperjelas, paket harga mendapat hierarki harga dan kartu pilihan tambahan yang lebih kuat, Tentang mendapat tata letak cerita/proses yang lebih visual, dan FAQ memakai daftar akordeon yang lebih mudah dipindai.
+- **Responsif:** tata letak menyesuaikan ponsel dan animasi/transisi menghormati reduced motion.
+
+### 2026-12-04 - Semua 20 demo menjadi live preview
+- **Diubah:** seluruh karya dalam direktori Contoh kini ditampilkan sebagai iframe live preview, bukan tautan teks saja.
+- **Dijaga:** iframe memakai lazy loading, kartu dapat diklik untuk membuka demo, dan hitungan galeri menyebut 20 live preview.
+
+### 2026-12-04 - Perombakan halaman Contoh
+- **Diselaraskan:** navbar dan footer memakai komponen serta gaya yang sama dengan beranda; Contoh ditandai sebagai halaman aktif.
+- **Diubah:** hero galeri dibuat ringkas, tiga proyek utama ditampilkan sebagai live preview, dan direktori 20 demo tetap tersedia.
+- **Diperjelas:** preview dimuat secara lazy, kartu membuka demo saat diklik, dan foto direktori tetap diberi keterangan sebagai ilustrasi.
+- **Ditambahkan:** animasi masuk, hover, serta aksen gerak halus dengan dukungan reduced motion.
+
+### 2026-12-04 - Rombak section 4 Alur Kerja
+- **Diubah:** empat tahap dibuat menjadi timeline dengan jalur progres horizontal di desktop dan vertikal di ponsel.
+- **Ditambahkan:** reveal bertahap, ikon mengambang, node bernomor, titik progres bergerak, serta kartu interaktif.
+- **Dipertahankan:** estimasi 3–7 hari setelah materi dan persetujuan lengkap; reduced motion didukung.
+
+### 2026-12-04 - Rombak total section 3 halaman Layanan
+- **Diganti:** bagian Materi Website menjadi komposisi dua panel: bahan yang disiapkan klien dan pekerjaan yang dibantu AJIEEB.
+- **Diperjelas:** teks dibantu dengan sumber gratis bila tersedia, fakta disetujui klien sebelum tayang, foto disiapkan klien, dan bantuan aset dibicarakan terpisah.
+- **Ditambahkan:** ikon besar, penanda alur, animasi panel, serta susunan vertikal responsif di ponsel.
+
+### 2026-12-04 - Rombak total section 2 halaman Layanan
+- **Diganti:** galeri enam kartu menjadi komposisi editorial dengan satu foto Unsplash besar dan daftar enam fitur vertikal.
+- **Ditambahkan:** ikon berwarna, indeks fitur, animasi masuk bertahap, serta interaksi foto dan baris fitur.
+- **Dipertahankan:** grid background halus pada section dan tata letak responsif.
+
+### 2026-12-04 - Rombak ulang kartu fitur Layanan
+- **Diubah:** kartu menjadi panel fitur beraksen warna dengan ikon besar berbidang solid, tint latar per kategori, dan komposisi tengah yang lebih kuat.
+- **Interaksi:** kartu terangkat saat hover/fokus dan ikon berubah bentuk dengan gerak halus; tata letak tetap responsif.
+
+### 2026-12-04 - Pemolesan kartu Top Accent Layanan
+- **Disempurnakan:** aksen atas dibuat penuh, ikon mendapat wadah bundar dengan halo warna, nomor urut ditambahkan, dan hierarki judul/keterangan diperkuat.
+- **Interaksi:** bayangan, elevasi, dan skala hover/fokus diselaraskan; ukuran tetap responsif.
+
+### 2026-12-04 - Kartu Top Accent pada fitur Layanan
+- **Diubah:** enam kartu memakai aksen warna di sisi atas, ikon di tengah, serta judul dan keterangan rata tengah.
+- **Ditambahkan:** aksen warna per fitur dan lingkar halus pada ikon saat hover/fokus.
+
+### 2026-12-04 - Penyegaran kartu fitur Layanan
+- **Diubah:** ikon diperbesar menjadi 62 piksel pada desktop dan kartu mendapat aksen garis, bayangan, serta efek hover/fokus yang lebih jelas.
+- **Responsif:** ikon dan kartu menyesuaikan ukuran tablet serta ponsel; transisi menghormati reduced motion.
+
+### 2026-12-04 - Grid background section fitur Layanan
+- **Ditambahkan:** grid garis hijau halus dengan fade lembut pada section 2 halaman Layanan; ukuran grid mengecil di layar ponsel.
+
+### 2026-12-04 - Penyelarasan navigasi dan footer halaman Layanan
+- **Diperbaiki:** aturan navbar Layanan kini menyalin tampilan akhir navbar beranda: header transparan mengambang, logo hijau, tautan kapsul, CTA gelap, dan menu ponsel putih.
+- **Disamakan:** footer memakai susunan identitas, navigasi, kontak WhatsApp, gelombang, dan hak cipta yang sama seperti beranda.
+
+### 2026-12-03 - Perbaikan responsif section struktur
+- **Diubah:** tata letak tujuh langkah pada layar ponsel menjadi timeline satu kolom; langkah terakhir tidak lagi mengambang sendiri.
+- **Ditambahkan:** garis vertikal penghubung serta kartu ringkas dengan nomor, ikon, judul, dan keterangan sejajar.
+
+### 2026-12-03 - Penghilangan seam tipis pada wave footer
+- **Diperbaiki:** lapisan pengisi dengan warna footer menutup celah subpiksel di sambungan bawah gelombang, terutama pada layar kecil.
+
+### 2026-12-03 - Penyatuan CTA dan wave footer di ponsel
+- **Disesuaikan:** latar foto CTA mengisi area responsif, ruang sebelum footer dikurangi, dan ukuran wave ditingkatkan pada layar sempit.
+
+### 2026-12-03 - Memperjelas foto parallax CTA
+- **Disesuaikan:** opasitas lapisan warna latar CTA diturunkan agar foto Unsplash terlihat lebih jelas di desktop dan ponsel.
+
+### 2026-12-03 - Latar parallax Unsplash pada CTA beranda
+- **Ditambahkan:** foto usaha Unsplash sebagai latar parallax di section Konsultasi, dengan lapisan warna lembut agar CTA tetap terbaca.
+- **Responsif:** perangkat kecil memakai attachment scroll; preferensi reduced motion juga menonaktifkan attachment tetap.
+
+### 2026-12-03 - Perombakan halaman Layanan
+- **Diubah:** hero layanan menjadi dua kolom dengan foto usaha, manfaat ringkas, dan CTA yang jelas.
+- **Diselaraskan:** enam kartu fitur, bagian materi, dan interaksi responsif mengikuti palet hijau AJIEEB.
+- **Ditambahkan:** animasi gambar, ikon, pola titik, dan reveal bertahap dengan dukungan reduced motion.
+
+### 2026-12-03 - Pratinjau langsung untuk kartu contoh
+- **Diganti:** foto ilustrasi di kartu Macha, Ayam Geprek, dan Warmindo menjadi iframe live preview ke masing-masing demo.
+- **Dijaga:** iframe dimuat secara lazy dan tidak menangkap klik, sehingga kartu tetap membuka situs demo saat dipilih.
+
+### 2026-12-03 - Perombakan tata letak footer
+- **Diubah:** footer kini memisahkan identitas AJIEEB, navigasi halaman, kontak WhatsApp, dan informasi hak cipta.
+- **Ditambahkan:** tautan kembali ke atas serta efek hover ringan pada navigasi dan tombol kontak; double wave tetap dipakai.
+- **Responsif:** susunan berubah menjadi dua kolom di ponsel dan satu kolom di layar kecil.
+
+### 2026-12-03 - Memperlihatkan wave di atas footer
+- **Diperbaiki:** footer tidak lagi memotong area wave yang melengkung ke atas; pembatasan overflow tetap berada pada wadah wave.
+
+### 2026-12-03 - Penyatuan bentuk wave dengan footer
+- **Diperbaiki:** garis wave diganti bentuk SVG terisi; gelombang depan memakai warna dasar footer agar batasnya menyatu tanpa garis lurus terpisah.
+- **Disesuaikan:** dua lapisan gelombang tetap bergerak dengan kecepatan berbeda.
+
+### 2026-12-03 - Pemisah double wave animasi di footer
+- **Ditambahkan:** dua garis gelombang SVG di atas footer dengan warna dan kecepatan gerak berbeda.
+- **Disesuaikan:** ruang atas footer memberi tempat untuk gelombang; animasi berhenti untuk preferensi reduced motion.
+
+### 2026-12-03 - Perombakan section Konsultasi WhatsApp
+- **Diubah:** CTA penutup menjadi banner hijau kontras dengan judul singkat dan tombol WhatsApp yang lebih menonjol.
+- **Ditambahkan:** animasi reveal, lingkaran dekoratif, sapuan cahaya, dan respons hover tombol; reduced motion didukung.
+
+### 2026-12-03 - Perbaikan visibilitas foto section Tentang
+- **Diperbaiki:** overlay yang menutup foto dihapus; gambar dipastikan memenuhi bingkai dan tampil sebagai lapisan utama.
+- **Diperbaiki:** label “Untuk UMKM” serta penanda durasi dipastikan berada di atas foto.
+
+### 2026-12-03 - Perombakan section Tentang AJIEEB
+- **Diubah:** section Tentang memakai latar hijau gelap, foto bisnis besar, teks yang lebih ringkas, dan penanda durasi pengerjaan.
+- **Ditambahkan:** animasi reveal berlawanan arah, foto zoom, label mengambang, aksen orbit, dan interaksi pada poin layanan.
+- **Aksesibilitas:** animasi mengikuti preferensi reduced motion.
+
+### 2026-12-03 - Perombakan section Paket UMKM
+- **Diubah:** section harga menjadi komposisi editorial dengan latar lembut, angka harga lebih menonjol, daftar manfaat lebih mudah dipindai, dan tautan rincian lebih jelas.
+- **Ditambahkan:** animasi reveal, aksen latar bergerak, garis gradien animasi, serta interaksi halus pada kartu dan daftar.
+- **Aksesibilitas:** animasi mengikuti preferensi reduced motion.
+
+### 2026-12-03 - Garis bawah section 2 dikembalikan
+- **Dikembalikan:** satu garis gradasi 2 piksel di batas bawah section struktur, seimbang dengan garis atas.
+- **Tetap:** checker grid pada section 2 dan Dot Lembut pada section 3.
+
+### 2026-12-03 - Checker grid menyambungkan section 2 dan 3
+- **Dihilangkan:** garis pemisah bawah pada section struktur website.
+- **Disatukan:** pola checker grid lembut pada latar section struktur dan Contoh Desain, dengan ukuran pola sama di desktop serta ponsel.
+
+### 2026-12-03 - Latar soft noise section Contoh Desain
+- **Diganti:** color blocks dihapus dan diganti gradasi hijau-krem lembut dengan tekstur noise SVG tipis.
+- **Disesuaikan:** aksen dekoratif menjadi orb bercahaya yang bergerak pelan; reduced motion tetap didukung.
+
+### 2026-12-03 - Latar color blocks pada section Contoh Desain
+- **Diubah:** latar section memakai blok warna mint, kuning lembut, peach, dan lavender dengan susunan responsif.
+- **Ditambahkan:** dua blok dekoratif bergerak pelan di belakang galeri; animasi berhenti untuk preferensi reduced motion.
+
+### 2026-12-03 - Rombak ulang section Contoh Desain
+- **Diubah:** galeri tiga kartu sejajar menjadi susunan editorial: satu demo utama dan dua demo pendamping; judul, keterangan, dan tautan dipisahkan pada kolom kiri.
+- **Ditambahkan:** animasi masuk dari sisi berbeda, zoom foto, gerak dekorasi, kartu miring tipis saat diarahkan, dan animasi tautan.
+- **Dijaga:** gambar memakai ukuran responsif Unsplash dan gerakan dimatikan untuk preferensi reduced motion.
+
+### 2026-12-03 - Perombakan section Contoh Desain
+- **Diubah:** galeri contoh memakai latar hijau lembut, kartu lebih tegas, gambar lebih dominan, label demo, dan tombol lihat demo yang lebih jelas.
+- **Ditambahkan:** animasi reveal bertahap, gerak orb dan titik dekoratif, zoom gambar, serta efek hover/fokus pada kartu dan tautan.
+- **Disederhanakan:** keterangan menjadi “Demo kuliner, bukan proyek klien” agar contoh tetap jelas statusnya.
+- **Aksesibilitas:** seluruh gerak dekoratif dinonaktifkan saat preferensi reduced motion aktif.
+
+### 2026-12-03 - Garis pemisah menjadi satu garis
+- **Diubah:** Double Rule pada section struktur diganti menjadi satu garis gradasi 2 piksel di batas atas dan bawah.
+- **Alasan:** tampilan dua garis terasa kurang cocok.
+
+### 2026-12-03 - Penebalan Double Rule
+- **Disesuaikan:** garis utama Double Rule pada section struktur menjadi 2 piksel, garis pendamping 1 piksel, dengan kontras gradasi yang lebih tegas.
+- **Alasan:** garis sebelumnya terlihat terlalu tipis pada tampilan website.
+
+### 2026-12-03 - Divider Double Rule pada section struktur
+- **Diubah:** garis pemisah atas dan bawah section struktur website menjadi pasangan garis horizontal bergradasi dengan jarak tipis.
+- **Alasan:** memberi batas visual yang lebih rapi tanpa menambah ornamen atau teks, tetap selaras dengan latar grid hijau lembut.
+- **Batas penerapan:** Double Rule dipakai pada section struktur utama; section lain tetap memakai jarak dan warna latarnya agar halaman tidak terasa penuh garis.
+
+### 2026-12-03 - Variasi animasi wave pada galeri divider
+- **Ditambahkan:** contoh Liquid Wave, Layered Wave, Water Ripple, Traveling Wave, dan Waveform di galeri lokal.
+- **Dijaga:** animasi menggunakan CSS/SVG, responsif, dan dimatikan untuk preferensi reduced motion.
+- **Dokumen terkait:** [Galeri garis pemisah](lab-divider-lokal.html).
+
+### 2026-12-03 - Galeri lokal gaya garis pemisah
+- **Ditambahkan:** file mandiri `lab-divider-lokal.html` untuk membandingkan pemisah hairline, fade, double, dotted, dashed, label, ikon, wave, zigzag, checker, dan beberapa animasi.
+- **Ditambahkan:** filter kategori dan dukungan preferensi reduced motion.
+- **Dokumen terkait:** [Galeri garis pemisah](lab-divider-lokal.html).
+
+### 2026-12-03 - Garis pemisah section peta
+- **Ditambahkan:** garis tipis bergradasi hijau pada tepi atas dan bawah section peta, dipadukan dengan pola checker latar.
+- **Dokumen terkait:** halaman [Beranda](public/index.html).
+
+### 2026-12-03 - Grid halus pada section peta halaman
+- **Diperbaiki:** garis grid diganti pola kotak checker/papan catur berkontras rendah pada latar section peta tujuh halaman, tetap menyatu dengan gradasi hijau.
+- **Dokumen terkait:** halaman [Beranda](public/index.html).
+
+### 2026-12-03 - Perombakan visual section peta halaman
+- **Diubah:** panel ringkasan dan grid kartu diganti menjadi jalur visual tujuh halaman dengan node ikon yang terhubung.
+- **Diperjelas:** susunan dari Beranda hingga Kontak ditampilkan sebagai satu alur; label tiap halaman tetap singkat.
+- **Ditambahkan:** garis jalur teranimasi, node muncul bertahap, dan respons ikon saat hover; reduced motion tetap didukung.
+- **Dokumen terkait:** halaman [Beranda](public/index.html).
+
+### 2026-12-03 - Rombak section peta tujuh halaman
+- **Diubah:** section isi website menjadi panel ringkasan dan grid peta halaman dengan label singkat.
+- **Dilengkapi:** kartu Tentang ditambahkan agar jumlah tujuh halaman sesuai dengan judul.
+- **Ditambahkan:** animasi reveal bertahap, efek hover pada ikon/kartu, dan orb dekoratif yang mengikuti palet hijau hero; reduced motion didukung.
+- **Dokumen terkait:** halaman [Beranda](public/index.html).
+
+### 2026-12-03 - Perbaikan lebar konten hero
+- **Diperbaiki:** lebar grid hero kini dibatasi maksimum 1160 piksel dan dipusatkan; aturan tablet dan ponsel memakai lebar kontainer tersendiri.
+- **Alasan:** aturan `width: 100%` pada grid menimpa batas kontainer sehingga isi hero melebar sampai tepi layar.
+- **Dokumen terkait:** halaman [Beranda](public/index.html).
+
+### 2026-12-03 - Tinggi hero, animasi badge, dan tilt pratinjau
+- **Disesuaikan:** hero kini minimal setinggi viewport; headline dan kolom kiri diperbesar.
+- **Ditambahkan:** badge harga dan kartu informasi mengambang naik-turun; pratinjau Macha mengikuti arah kursor dengan efek tilt 3D ringan.
+- **Dijaga:** tilt aktif untuk pointer halus, pratinjau tetap bisa dibuka lewat tautan, dan gerakan mengikuti preferensi reduced motion.
+- **Dokumen terkait:** halaman [Beranda](public/index.html), [JavaScript utama](public/js/main.js).
+
+### 2026-12-03 - Animasi navbar dan menu aktif
+- **Disesuaikan:** navbar mengikuti referensi dengan latar mesh tetap terlihat, brand di kiri, menu Beranda aktif berbentuk pill, dan tombol WhatsApp gelap.
+- **Ditambahkan:** animasi masuk bertahap untuk tautan, gerak indikator menu, kilau CTA saat hover, respons logo, dan transisi dropdown ponsel.
+- **Dijaga:** semua animasi mengikuti preferensi reduced motion.
+- **Dokumen terkait:** halaman [Beranda](public/index.html).
+
+### 2026-12-03 - Pembaruan pratinjau website hero
+- **Diganti:** sumber iframe, label alamat, dan tautan langsung di hero menggunakan `https://ajiz7onsite.github.io/Macha/`.
+- **Dokumen terkait:** halaman [Beranda](public/index.html).
+
+### 2026-12-03 - Mesh gradient hijau dan pratinjau Fannaniaoc
+- **Diubah:** latar hero menjadi mesh gradasi hijau lembut dengan tiga orb CSS yang bergerak pelan dan berhenti untuk preferensi reduced motion.
+- **Diganti:** foto hero kanan menjadi pratinjau iframe `fannaniaoc.xo.je`, dimuat secara lazy, dengan tautan langsung sebagai fallback.
+- **Diselaraskan:** warna navbar, teks hero, tombol, dan elemen harga ke palet hijau.
+- **Dokumen terkait:** halaman [Beranda](public/index.html).
+
+### 2026-12-03 - Penyempurnaan tipografi hero dan navbar
+- **Diperjelas:** ukuran tautan navigasi, label, tombol, ringkasan paket, dan teks pendukung agar lebih nyaman dibaca.
+- **Disesuaikan:** ukuran serta jarak huruf headline supaya tegas tanpa terlalu rapat; tetap memakai font sistem agar tidak menambah permintaan font eksternal.
+- **Dokumen terkait:** halaman [Beranda](public/index.html).
+
+### 2026-12-03 - Rombak lanjutan hero dan navbar beranda
+- **Dirombak:** hero menjadi bidang cobalt penuh dengan aksen coral, lime, dan garis diagonal; navbar kini menyatu langsung di atas bidang hero tanpa kapsul putih.
+- **Diselaraskan:** tautan navigasi, tombol menu ponsel, CTA, bingkai foto, badge harga, dan kartu info memakai palet serta bentuk yang sama.
+- **Dokumen terkait:** halaman [Beranda](public/index.html).
+
+### 2026-12-03 - Rancangan baru hero dan navbar beranda
+- **Dibuat ulang:** navbar dan hero beranda dengan komposisi editorial berwarna krem, biru kobalt, coral, dan lime, tanpa memakai markup rancangan sebelumnya.
+- **Dipertahankan:** tautan navigasi, menu responsif, CTA WhatsApp, kata kunci jasa website UMKM, harga mulai, cakupan halaman, dan estimasi waktu.
+- **Ditambahkan:** foto Unsplash, animasi masuk ringan, interaksi tombol, serta dukungan reduced motion.
+- **Dokumen terkait:** halaman [Beranda](public/index.html).
+
+### 2026-12-03 - Pengosongan hero dan navbar beranda
+- **Dihapus sementara:** markup navbar dan hero dari beranda agar rancangan berikutnya dimulai tanpa terikat desain sebelumnya.
+- **Dihapus:** override navbar yang dibuat pada iterasi sebelumnya; section layanan kini menjadi konten pertama setelah pembuka aksesibilitas.
+- **Dokumen terkait:** halaman [Beranda](public/index.html).
+
 ### 2026-12-03 - Navbar mengambang di atas hero
 - **Diubah:** header menjadi panel gradien mengambang di atas hero, sehingga tidak lagi menyisakan baris ruang di bawah navbar.
 - **Disesuaikan:** jarak atas dan tinggi hero beranda serta hero halaman lain agar konten tetap terbaca dan tidak tertutup panel, termasuk di layar ponsel.

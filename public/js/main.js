@@ -94,6 +94,37 @@ if (menuToggle && primaryNav) {
   });
 }
 
+const heroPreviewStage = document.querySelector(".launch-visual");
+const heroPreview = document.querySelector(".launch-photo");
+const supportsFinePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+if (heroPreviewStage && heroPreview && supportsFinePointer.matches && !prefersReducedMotion.matches) {
+  let tiltFrame = 0;
+  let pointerTiltX = 0;
+  let pointerTiltY = 0;
+
+  heroPreviewStage.addEventListener("pointermove", (event) => {
+    const bounds = heroPreviewStage.getBoundingClientRect();
+    const x = (event.clientX - bounds.left) / bounds.width - 0.5;
+    const y = (event.clientY - bounds.top) / bounds.height - 0.5;
+    pointerTiltX = (-y * 5).toFixed(2);
+    pointerTiltY = (x * 7).toFixed(2);
+
+    if (tiltFrame) return;
+    tiltFrame = window.requestAnimationFrame(() => {
+      heroPreview.style.setProperty("--tilt-x", `${pointerTiltX}deg`);
+      heroPreview.style.setProperty("--tilt-y", `${pointerTiltY}deg`);
+      tiltFrame = 0;
+    });
+  });
+
+  heroPreviewStage.addEventListener("pointerleave", () => {
+    heroPreview.style.setProperty("--tilt-x", "0deg");
+    heroPreview.style.setProperty("--tilt-y", "0deg");
+  });
+}
+
 const year = document.querySelector("#current-year");
 if (year) year.textContent = String(new Date().getFullYear());
 
