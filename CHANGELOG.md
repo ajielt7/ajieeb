@@ -5,7 +5,7 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 ## Unreleased
 
 ### 2026-12-05 - Menghaluskan sambungan gelombang footer
-- **Diperbaiki:** gelombang footer memakai SVG selebar area tanpa tile berulang; tiap lapisan bergerak perlahan dengan kecepatan berbeda agar tidak muncul garis sambungan.
+- **Diperbaiki:** bentuk gelombang dikembalikan ke lapisan CSS berulang setelah versi SVG selebar layar tampak terpotong pada tampilan aktual.
 
 ### 2026-12-05 - Memperbaiki pemuatan ikon pada URL bersih
 - **Diperbaiki:** stylesheet Font Awesome dimuat dari path root absolut agar tetap ditemukan pada halaman beralamat `/layanan/`, `/harga/`, dan URL bersih lainnya.
