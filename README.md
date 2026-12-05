@@ -99,3 +99,6 @@ Setiap perubahan penting pada tujuan, halaman, fitur, teknologi, atau deployment
 ## Status informasi
 
 Dokumen ini merekam keputusan awal dari perencanaan. Hal yang belum diputuskan ditandai sebagai rencana atau pertanyaan terbuka, bukan fakta final.
+
+
+Kebijakan pembatalan dan refund DP: [public/kebijakan-pengembalian.html](public/kebijakan-pengembalian.html).
