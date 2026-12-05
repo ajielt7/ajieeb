@@ -4,6 +4,11 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-05 - Menambahkan data produk terstruktur untuk paket website
+- **Ditambahkan:** JSON-LD `Product` dan `Offer` pada halaman Harga, dengan hasil website yang diserahkan, cakupan 7 halaman, harga Rp300.000, ketersediaan online, wilayah Indonesia, revisi, estimasi, dan pilihan tambahan SEO dasar + Google Search Console Rp100.000.
+- **Diperbarui:** bagian paket pada halaman Harga memiliki ID khusus untuk tautan detail paket.
+- **Catatan:** structured data membantu Google memahami penawaran; untuk Shopping, penawaran juga perlu dikirim melalui Merchant Center atau integrasi marketplace dan mengikuti peninjauan Google.
+
 ### 2026-12-05 - Memetakan bidang alamat sesuai wilayah
 - **Diperbaiki:** `streetAddress` berisi Cimekar dan `addressLocality` berisi Cileunyi, sesuai rincian alamat yang diberikan.
 
