@@ -26,6 +26,8 @@
 | FAQ | `public/faq.html` | Menjawab pertanyaan umum |
 | Kontak | `public/kontak.html` | CTA WhatsApp |
 
+URL publik memakai slug tanpa ekstensi, dengan garis miring akhir: `/layanan/`, `/contoh/`, `/harga/`, `/tentang/`, `/faq/`, `/kontak/`, dan `/kebijakan-pengembalian/`. Beranda memakai `/`. `public/.htaccess` memetakan slug tersebut ke file HTML sumber dan mengalihkan URL `.html` lama dengan HTTP 301. File verifikasi Google Search Console dikecualikan.
+
 ## Struktur file
 
 `public/` adalah sumber berkas yang diterbitkan; workflow menyalin isinya ke `htdocs/` agar URL publik tetap sama. Dokumentasi proyek tidak ikut diunggah.

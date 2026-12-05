@@ -4,6 +4,11 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-05 - Merapikan URL publik
+- **Diubah:** halaman memakai URL pendek ber-slug dan garis miring akhir, seperti `/layanan/` dan `/harga/`; beranda menggunakan `/`.
+- **Dijaga:** URL `.html` lama dialihkan permanen ke URL baru; berkas verifikasi Google Search Console tetap memakai nama aslinya.
+- **Diselaraskan:** canonical, Open Graph, tautan internal, JSON-LD, `sitemap.xml`, dan `llms.txt` mengikuti URL publik baru.
+
 ### 2026-12-05 - Membuat halaman kebijakan pengembalian DP
 - **Ditambahkan:** halaman publik `/kebijakan-pengembalian.html` dengan ketentuan refund DP sebelum pekerjaan dimulai, pembayaran lunas, pembatalan setelah pekerjaan dimulai, dan penyerahan digital.
 - **Diperbarui:** FAQ, harga, sitemap, dan JSON-LD Organization/Offer mengarah ke URL kebijakan khusus yang sama.

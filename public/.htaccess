@@ -1,0 +1,10 @@
+RewriteEngine On
+
+# Use one canonical address for the homepage.
+RewriteRule ^index\.html$ / [R=301,L]
+
+# Redirect existing page URLs so old links and search results keep working.
+RewriteRule ^(layanan|contoh|harga|tentang|faq|kontak|kebijakan-pengembalian)\.html$ /$1/ [R=301,L]
+
+# Serve the existing static HTML files at clean, readable paths.
+RewriteRule ^(layanan|contoh|harga|tentang|faq|kontak|kebijakan-pengembalian)/?$ $1.html [L]
