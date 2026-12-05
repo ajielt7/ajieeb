@@ -130,6 +130,9 @@ AJIEEB dapat membantu menyusun teks dengan sumber gratis bila memungkinkan; kamu
 ### Berapa kali revisi yang termasuk?
 Paket mencakup maksimal dua putaran revisi dalam cakupan yang telah disepakati. Halaman, fitur, atau perubahan besar baru dihitung sebagai pekerjaan tambahan.
 
+### Bagaimana kebijakan pengembalian DP?
+DP Rp150.000 dapat diminta kembali jika klien membatalkan sebelum pengerjaan dimulai. Ketentuan pembatalan setelah pengerjaan dimulai disepakati sebelum proyek dimulai.
+
 ### Bagaimana jika ada masalah setelah website tayang?
 Perawatan ringan untuk pemeriksaan/perbaikan error sederhana dirancang Rp150.000 per hari kerja. Penambahan kode atau pekerjaan berat diperiksa dan ditawarkan terpisah sebelum dikerjakan. Batas waktu kerja dalam satu hari masih perlu ditetapkan.
 

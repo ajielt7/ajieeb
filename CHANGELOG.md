@@ -4,6 +4,10 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-05 - Menambahkan kebijakan pengembalian DP
+- **Ditambahkan:** FAQ bahwa DP Rp150.000 dapat diminta kembali bila pembatalan dilakukan sebelum pengerjaan dimulai.
+- **Dihubungkan:** `hasMerchantReturnPolicy` dari Organization dan Offer ke kebijakan yang tampil di FAQ; tidak menetapkan jumlah hari retur yang tidak sesuai dengan syarat berbasis status pengerjaan.
+
 ### 2026-12-05 - Menambahkan gambar pada data produk
 - **Ditambahkan:** ilustrasi pratinjau hasil website UMKM yang tampil di halaman Harga dan dipakai sebagai properti `image` JSON-LD Product.
 - **Tujuan:** melengkapi data gambar produk sesuai peringatan Rich Results Test tanpa memakai ulasan atau rating yang belum tersedia.
