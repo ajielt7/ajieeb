@@ -4,6 +4,9 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-05 - Memperbaiki pemuatan ikon pada URL bersih
+- **Diperbaiki:** stylesheet Font Awesome dimuat dari path root absolut agar tetap ditemukan pada halaman beralamat `/layanan/`, `/harga/`, dan URL bersih lainnya.
+
 ### 2026-12-05 - Merapikan URL publik
 - **Diubah:** halaman memakai URL pendek ber-slug dan garis miring akhir, seperti `/layanan/` dan `/harga/`; beranda menggunakan `/`.
 - **Dijaga:** URL `.html` lama dialihkan permanen ke URL baru; berkas verifikasi Google Search Console tetap memakai nama aslinya.
