@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Contoh hasil Paket Website UMKM AJIEEB</title>
+  <desc id="desc">Pratinjau website usaha dengan informasi produk, tombol WhatsApp, dan tampilan responsif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="25" y1="30" x2="1172" y2="658" gradientUnits="userSpaceOnUse"><stop stop-color="#E6F7EC"/><stop offset=".56" stop-color="#F4F7EA"/><stop offset="1" stop-color="#FCE9D8"/></linearGradient>
+    <linearGradient id="screen" x1="146" y1="94" x2="1060" y2="593" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF"/><stop offset="1" stop-color="#F7FBF6"/></linearGradient>
+    <linearGradient id="button" x1="220" y1="475" x2="461" y2="526" gradientUnits="userSpaceOnUse"><stop stop-color="#176B53"/><stop offset="1" stop-color="#238968"/></linearGradient>
+    <filter id="shadow" x="75" y="43" width="1050" height="596" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/><feOffset dy="18"/><feGaussianBlur stdDeviation="22"/><feComposite in2="hardAlpha" operator="out"/><feColorMatrix values="0 0 0 0 .071 0 0 0 0 0 .235 0 0 0 0 .173 0 0 0 .16 0"/><feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/><feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/></filter>
+    <clipPath id="window"><rect x="119" y="87" width="962" height="482" rx="28"/></clipPath>
+  </defs>
+  <rect width="1200" height="675" rx="28" fill="url(#bg)"/>
+  <circle cx="1048" cy="115" r="166" fill="#B9E8C7" fill-opacity=".34"/>
+  <circle cx="130" cy="615" r="190" fill="#D5ED7A" fill-opacity=".25"/>
+  <g filter="url(#shadow)">
+    <g clip-path="url(#window)">
+      <rect x="119" y="87" width="962" height="482" rx="28" fill="url(#screen)"/>
+      <path d="M119 115a28 28 0 0 1 28-28h906a28 28 0 0 1 28 28v45H119v-45Z" fill="#F2F5F1"/>
+      <circle cx="153" cy="121" r="7" fill="#EC8B74"/><circle cx="177" cy="121" r="7" fill="#E9C96E"/><circle cx="201" cy="121" r="7" fill="#75B991"/>
+      <rect x="264" y="105" width="595" height="31" rx="15.5" fill="#FFF" stroke="#E0E9E1"/>
+      <circle cx="283" cy="120" r="5" fill="#86B99A"/><path d="M299 120h181" stroke="#A4B3A9" stroke-width="6" stroke-linecap="round"/>
+      <rect x="157" y="188" width="45" height="45" rx="14" fill="#D7ED7B"/><path d="m179.5 196 13 24h-6l-2.5-5h-9l-2.5 5h-6l13-24Zm0 12-2.5 5h5l-2.5-5Z" fill="#123C32"/>
+      <text x="216" y="207" fill="#173B31" font-family="Arial,sans-serif" font-size="19" font-weight="700">KEDAI NUSANTARA</text>
+      <text x="216" y="226" fill="#6E8277" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2">CERITA RASA LOKAL</text>
+      <text x="773" y="215" fill="#52675F" font-family="Arial,sans-serif" font-size="14" font-weight="600">Beranda</text>
+      <text x="857" y="215" fill="#52675F" font-family="Arial,sans-serif" font-size="14" font-weight="600">Produk</text>
+      <text x="933" y="215" fill="#52675F" font-family="Arial,sans-serif" font-size="14" font-weight="600">Kontak</text>
+      <path d="M157 286h408" stroke="#D7ED7B" stroke-width="5" stroke-linecap="round"/>
+      <text x="157" y="342" fill="#173B31" font-family="Arial,sans-serif" font-size="42" font-weight="700">Usaha lokal,</text>
+      <text x="157" y="391" fill="#176B53" font-family="Arial,sans-serif" font-size="42" font-weight="700">lebih mudah dikenal.</text>
+      <text x="159" y="426" fill="#61766A" font-family="Arial,sans-serif" font-size="17">Tampilkan produk, lokasi, dan cara pesan</text>
+      <text x="159" y="451" fill="#61766A" font-family="Arial,sans-serif" font-size="17">dalam satu website yang nyaman dibuka.</text>
+      <rect x="157" y="483" width="222" height="54" rx="27" fill="url(#button)"/>
+      <circle cx="187" cy="510" r="13" fill="#FFF" fill-opacity=".18"/><path d="M181 510h12m-5-5 5 5-5 5" stroke="#FFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="208" y="516" fill="#FFF" font-family="Arial,sans-serif" font-size="15" font-weight="700">Pesan via WhatsApp</text>
+      <rect x="662" y="267" width="340" height="254" rx="22" fill="#E8F2E7"/>
+      <rect x="684" y="288" width="296" height="212" rx="15" fill="#D7ED7B"/>
+      <circle cx="836" cy="380" r="71" fill="#F8F4DF"/>
+      <path d="M791 396c18-37 72-48 103-8-9 43-46 66-83 40l-20-32Z" fill="#EFA16C"/>
+      <path d="M802 390c18-23 54-33 81-7" stroke="#FFF4D5" stroke-width="12" stroke-linecap="round"/>
+      <circle cx="820" cy="379" r="5" fill="#4E7654"/><circle cx="849" cy="366" r="5" fill="#4E7654"/><circle cx="869" cy="393" r="5" fill="#4E7654"/>
+      <rect x="705" y="458" width="149" height="25" rx="12.5" fill="#FFF" fill-opacity=".9"/>
+      <path d="M721 470h86" stroke="#718475" stroke-width="6" stroke-linecap="round"/>
+      <rect x="879" y="454" width="80" height="32" rx="16" fill="#176B53"/><text x="899" y="475" fill="#FFF" font-family="Arial,sans-serif" font-size="12" font-weight="700">Lihat menu</text>
+      <rect x="902" y="250" width="118" height="40" rx="20" fill="#FFF"/><circle cx="922" cy="270" r="7" fill="#238968"/><path d="M919 270h6m-3-3v6" stroke="#FFF" stroke-width="1.5" stroke-linecap="round"/><text x="938" y="274" fill="#315B47" font-family="Arial,sans-serif" font-size="11" font-weight="700">TAMPIL RESPONSIF</text>
+      <path d="M119 554h962" stroke="#E1EAE1" stroke-width="1"/><text x="157" y="586" fill="#718477" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">CONTOH HASIL WEBSITE UMKM • AJIEEB</text>
+    </g>
+    <rect x="119.5" y="87.5" width="961" height="481" rx="27.5" stroke="#FFF" stroke-opacity=".85"/>
+  </g>
+</svg>

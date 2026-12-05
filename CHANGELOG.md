@@ -4,6 +4,10 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-05 - Menambahkan gambar pada data produk
+- **Ditambahkan:** ilustrasi pratinjau hasil website UMKM yang tampil di halaman Harga dan dipakai sebagai properti `image` JSON-LD Product.
+- **Tujuan:** melengkapi data gambar produk sesuai peringatan Rich Results Test tanpa memakai ulasan atau rating yang belum tersedia.
+
 ### 2026-12-05 - Menambahkan data produk terstruktur untuk paket website
 - **Ditambahkan:** JSON-LD `Product` dan `Offer` pada halaman Harga, dengan hasil website yang diserahkan, cakupan 7 halaman, harga Rp300.000, ketersediaan online, wilayah Indonesia, revisi, estimasi, dan pilihan tambahan SEO dasar + Google Search Console Rp100.000.
 - **Diperbarui:** bagian paket pada halaman Harga memiliki ID khusus untuk tautan detail paket.
