@@ -4,6 +4,11 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-05 - Menyiapkan rubrik teknologi dan transparansi redaksi
+- **Ditambahkan:** bagian teknologi di beranda, katalog teknologi, panduan stack AJIEEB, serta profil penulis dan kebijakan editorial.
+- **Diselaraskan:** halaman artikel memakai URL kanonis, tanggal/bio penulis yang terlihat, `BlogPosting` JSON-LD untuk panduan, gambar sosial, dan tautan sitemap.
+- **Dicatat:** pedoman untuk membedakan materi evergreen dari laporan aktual; NewsArticle dan News Sitemap hanya dipakai saat benar-benar ada berita yang memenuhi ketentuannya.
+
 ### 2026-12-05 - Menghaluskan sambungan gelombang footer
 - **Diperbaiki:** bentuk gelombang dikembalikan ke lapisan CSS berulang setelah versi SVG selebar layar tampak terpotong pada tampilan aktual.
 

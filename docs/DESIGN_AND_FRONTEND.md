@@ -25,8 +25,13 @@
 | Tentang | `public/tentang.html` | Profil dan cara kerja |
 | FAQ | `public/faq.html` | Menjawab pertanyaan umum |
 | Kontak | `public/kontak.html` | CTA WhatsApp |
+| Teknologi | `public/teknologi.html` | Logo/nama stack tertaut ke penjelasan terperinci |
+| Panduan teknologi | `public/teknologi-ajieeb.html` | Artikel evergreen dengan `BlogPosting` JSON-LD |
+| Redaksi | `public/redaksi.html` | Identitas penulis, penerbit, koreksi, dan standar konten |
 
 URL publik memakai slug tanpa ekstensi, dengan garis miring akhir: `/layanan/`, `/contoh/`, `/harga/`, `/tentang/`, `/faq/`, `/kontak/`, dan `/kebijakan-pengembalian/`. Beranda memakai `/`. `public/.htaccess` memetakan slug tersebut ke file HTML sumber dan mengalihkan URL `.html` lama dengan HTTP 301. File verifikasi Google Search Console dikecualikan.
+
+Konten teknologi yang menjelaskan penggunaan sehari-hari diperlakukan sebagai panduan (`BlogPosting`), bukan berita. Lihat [pedoman editorial](EDITORIAL_GUIDELINES.md) untuk aturan berita aktual dan news sitemap.
 
 ## Struktur file
 

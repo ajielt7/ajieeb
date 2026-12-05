@@ -16,4 +16,7 @@ Gunakan informasi harga dan layanan pada halaman terkait sebagai acuan terbaru. 
 - [FAQ](https://ajieeb.gt.tc/faq/): Jawaban pertanyaan umum tentang layanan.
 - [Kontak](https://ajieeb.gt.tc/kontak/): WhatsApp dan lokasi AJIEEB di Google Maps.
 - [Kebijakan Pembatalan DP](https://ajieeb.gt.tc/kebijakan-pengembalian/): Ketentuan pembatalan dan pengembalian pembayaran jasa website.
+- [Teknologi](https://ajieeb.gt.tc/teknologi/): Ringkasan teknologi yang dipakai AJIEEB.
+- [Panduan stack AJIEEB](https://ajieeb.gt.tc/teknologi-ajieeb/): Fungsi, kelebihan, batasan, dan cara penggunaan stack website AJIEEB.
+- [Penulis dan redaksi](https://ajieeb.gt.tc/redaksi/): Identitas penerbit, standar editorial, dan cara mengajukan koreksi.
 - [Sitemap](https://ajieeb.gt.tc/sitemap.xml): Daftar URL halaman website.

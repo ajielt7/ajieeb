@@ -74,6 +74,7 @@ Portofolio awal berisi 20 demo konsep untuk bisnis makanan/minuman. Tampilkan se
 - `public/robots.txt`, `public/sitemap.xml`, `public/llms.txt`, serta file verifikasi Search Console menjadi file root situs setelah deploy.
 - URL publik memakai slug ringkas berbahasa Indonesia, seperti `/layanan/`, `/harga/`, dan `/faq/`; beranda memakai `/`. `public/.htaccess` memetakan slug ke file HTML sumber dan mengalihkan URL `.html` lama secara permanen. File verifikasi Search Console tetap memakai nama `.html` aslinya.
 - `docs/` hanya untuk dokumentasi internal dan tidak diunggah ke hosting.
+- Rubrik teknologi publik: `/teknologi/`; profil dan standar editorial: `/redaksi/`. Baca [pedoman artikel dan berita](docs/EDITORIAL_GUIDELINES.md) sebelum menerbitkan berita aktual.
 - Workflow: [deploy.yml](.github/workflows/deploy.yml).
 - Rancangan tampilan dan arsitektur: [DESIGN_AND_FRONTEND.md](docs/DESIGN_AND_FRONTEND.md).
 
