@@ -722,3 +722,11 @@ h2 { font-size: clamp(36px, 4.5vw, 54px); font-weight: 800; line-height: 1.08; }
 @media(max-width:980px){.header-inner{min-height:74px}.menu-toggle{display:grid;place-items:center;cursor:pointer}.primary-nav{position:absolute;top:calc(100% + 4px);right:17px;left:17px;display:none;align-items:stretch;gap:0;padding:9px;border:1px solid rgba(16,42,82,.12);border-radius:16px;background:linear-gradient(120deg,#fff8f3,#f8f3ff 48%,#effaff);box-shadow:0 18px 44px rgba(16,42,82,.16)}.primary-nav.is-open{display:flex;flex-direction:column}.primary-nav>a:not(.nav-cta){padding:11px 13px;border-bottom:1px solid rgba(16,42,82,.08)}.nav-cta{margin-top:9px}}
 @media(max-width:980px){.header-inner{padding-inline:17px}}
 @media(max-width:720px){.header-inner{min-height:68px;margin-top:10px;padding-inline:14px;border-radius:18px}.header-inner::after{right:14px;left:14px;height:4px}.hero-future{padding-top:116px}.hero-future .hero-grid{min-height:0}.page-hero{padding-top:122px}}
+
+/* Seam-free footer waves: one stretched SVG per layer, gently translated. */
+.footer-wave-line{left:-5%;width:110%;background-repeat:no-repeat!important;background-position:center!important;background-size:100% 100%!important;will-change:transform!important}
+.footer-wave-back{background-image:url("/images/footer-wave-back.svg")!important;animation:footer-wave-drift-back 19s ease-in-out infinite alternate!important}
+.footer-wave-front{background-image:url("/images/footer-wave-front.svg")!important;animation:footer-wave-drift-front 11s ease-in-out infinite alternate!important}
+@keyframes footer-wave-drift-back{from{transform:translate3d(2%,0,0)}to{transform:translate3d(-2%,0,0)}}
+@keyframes footer-wave-drift-front{from{transform:translate3d(-2%,0,0)}to{transform:translate3d(2%,0,0)}}
+@media(prefers-reduced-motion:reduce){.footer-wave-line{animation:none!important;transform:none!important}}
