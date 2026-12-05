@@ -4,6 +4,11 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-05 - Menyelaraskan daftar teknologi AJIEEB
+- **Diperbarui:** beranda, katalog, dan artikel kini memuat 16 teknologi yang diberikan pengguna: HTML, JS, CSS, InfinityFree, GitHub, Cloudflare, Google Firebase, Netlify, Tawk.to, WhatsApp, Google Cloud Console, Google Rich Results, Google Analytics, Google Search Console, Cloudflare Analytics, dan GitHub Actions.
+- **Dihapus dari daftar teknologi:** Unsplash dan Font Awesome karena hanya dipakai sebagai aset sementara.
+- **Diselaraskan:** artikel menampilkan tanggal pembaruan dan metadata `dateModified` yang sesuai.
+
 ### 2026-12-05 - Menyiapkan rubrik teknologi dan transparansi redaksi
 - **Ditambahkan:** bagian teknologi di beranda, katalog teknologi, panduan stack AJIEEB, serta profil penulis dan kebijakan editorial.
 - **Diselaraskan:** halaman artikel memakai URL kanonis, tanggal/bio penulis yang terlihat, `BlogPosting` JSON-LD untuk panduan, gambar sosial, dan tautan sitemap.
