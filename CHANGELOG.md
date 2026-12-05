@@ -4,6 +4,9 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-05 - Menghaluskan sambungan gelombang footer
+- **Diperbaiki:** titik awal dan akhir tile SVG gelombang kini bertemu dengan tinggi dan arah garis yang sama agar tidak tampak garis putus saat pola diulang.
+
 ### 2026-12-05 - Memperbaiki pemuatan ikon pada URL bersih
 - **Diperbaiki:** stylesheet Font Awesome dimuat dari path root absolut agar tetap ditemukan pada halaman beralamat `/layanan/`, `/harga/`, dan URL bersih lainnya.
 
