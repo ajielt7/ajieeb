@@ -69,10 +69,10 @@ Portofolio awal berisi 20 demo konsep untuk bisnis makanan/minuman. Tampilkan se
 ## Struktur frontend
 
 - `public/` berisi file situs yang dipublikasikan; workflow mengunggah isinya ke root `htdocs/`.
-- `public/index.html` adalah Beranda; enam halaman lainnya sejajar di folder yang sama agar URL tetap sederhana.
-- `public/css/` dan `public/js/` berisi stylesheet, font ikon, dan JavaScript antarmuka.
-- `public/robots.txt`, `public/sitemap.xml`, `public/llms.txt`, serta file verifikasi Search Console menjadi file root situs setelah deploy.
-- URL publik memakai slug ringkas berbahasa Indonesia, seperti `/layanan/`, `/harga/`, dan `/faq/`; beranda memakai `/`. `public/.htaccess` memetakan slug ke file HTML sumber dan mengalihkan URL `.html` lama secara permanen. File verifikasi Search Console tetap memakai nama `.html` aslinya.
+- `public/index.html` adalah Beranda. Setiap halaman lain berada di folder sendiri dengan `index.html`, misalnya `public/layanan/index.html` dan `public/harga/index.html`.
+- `public/assets/` menampung aset website: `css/`, `js/`, dan `images/`. Halaman memanggilnya dengan jalur seperti `/assets/css/styles.css` dan `/assets/images/ajieeb.svg`.
+- `public/robots.txt`, `public/sitemap.xml`, `public/llms.txt`, favicon, file verifikasi Search Console, dan `.htaccess` tetap berada di root `public/` agar tersedia di root domain setelah deploy.
+- Struktur folder halaman menghasilkan URL publik yang mudah dibaca, seperti `/layanan/`, `/harga/`, dan `/faq/`; beranda memakai `/`. `.htaccess` mengalihkan URL lama `.html` serta alamat `/<slug>/index.html` ke URL kanonis. Sitemap menggunakan URL kanonis tersebut.
 - `docs/` hanya untuk dokumentasi internal dan tidak diunggah ke hosting.
 - Rubrik teknologi publik: `/teknologi/`; profil dan standar editorial: `/redaksi/`. Baca [pedoman artikel dan berita](docs/EDITORIAL_GUIDELINES.md) sebelum menerbitkan berita aktual.
 - Workflow: [deploy.yml](.github/workflows/deploy.yml).
@@ -103,4 +103,4 @@ Setiap perubahan penting pada tujuan, halaman, fitur, teknologi, atau deployment
 Dokumen ini merekam keputusan awal dari perencanaan. Hal yang belum diputuskan ditandai sebagai rencana atau pertanyaan terbuka, bukan fakta final.
 
 
-Kebijakan pembatalan dan refund DP: [public/kebijakan-pengembalian.html](public/kebijakan-pengembalian.html).
+Kebijakan pembatalan dan refund DP: [halaman kebijakan](public/kebijakan-pengembalian/index.html).

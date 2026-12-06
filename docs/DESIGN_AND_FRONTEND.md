@@ -19,17 +19,17 @@
 | Halaman | File | Tujuan |
 |---|---|---|
 | Beranda | `public/index.html` | Pesan utama dan ringkasan layanan |
-| Layanan | `public/layanan.html` | Manfaat, materi, dan alur kerja |
-| Contoh | `public/contoh.html` | Demo konsep dengan tautan |
-| Harga | `public/harga.html` | Paket dasar dan pilihan tambahan |
-| Tentang | `public/tentang.html` | Profil dan cara kerja |
-| FAQ | `public/faq.html` | Menjawab pertanyaan umum |
-| Kontak | `public/kontak.html` | CTA WhatsApp |
-| Teknologi | `public/teknologi.html` | Logo/nama stack tertaut ke penjelasan terperinci |
-| Panduan teknologi | `public/teknologi-ajieeb.html` | Artikel evergreen dengan `BlogPosting` JSON-LD |
-| Redaksi | `public/redaksi.html` | Identitas penulis, penerbit, koreksi, dan standar konten |
+| Layanan | `public/layanan/index.html` | Manfaat, materi, dan alur kerja |
+| Contoh | `public/contoh/index.html` | Demo konsep dengan tautan |
+| Harga | `public/harga/index.html` | Paket dasar dan pilihan tambahan |
+| Tentang | `public/tentang/index.html` | Profil dan cara kerja |
+| FAQ | `public/faq/index.html` | Menjawab pertanyaan umum |
+| Kontak | `public/kontak/index.html` | CTA WhatsApp |
+| Teknologi | `public/teknologi/index.html` | Logo/nama stack tertaut ke penjelasan terperinci |
+| Panduan teknologi | `public/teknologi-ajieeb/index.html` | Artikel evergreen dengan `BlogPosting` JSON-LD |
+| Redaksi | `public/redaksi/index.html` | Identitas penulis, penerbit, koreksi, dan standar konten |
 
-URL publik memakai slug tanpa ekstensi, dengan garis miring akhir: `/layanan/`, `/contoh/`, `/harga/`, `/tentang/`, `/faq/`, `/kontak/`, dan `/kebijakan-pengembalian/`. Beranda memakai `/`. `public/.htaccess` memetakan slug tersebut ke file HTML sumber dan mengalihkan URL `.html` lama dengan HTTP 301. File verifikasi Google Search Console dikecualikan.
+URL publik memakai slug tanpa ekstensi, dengan garis miring akhir: `/layanan/`, `/contoh/`, `/harga/`, `/tentang/`, `/faq/`, `/kontak/`, dan `/kebijakan-pengembalian/`. Beranda memakai `/`. Setiap URL halaman dilayani dari `slug/index.html`; `.htaccess` mengalihkan URL `.html` lama dengan HTTP 301. File verifikasi Google Search Console dikecualikan.
 
 Konten teknologi yang menjelaskan penggunaan sehari-hari diperlakukan sebagai panduan (`BlogPosting`), bukan berita. Lihat [pedoman editorial](EDITORIAL_GUIDELINES.md) untuk aturan berita aktual dan news sitemap.
 
@@ -47,18 +47,26 @@ AJIEEB/
 |   `-- WEBSITE_DRAFT.md
 |-- public/
 |   |-- index.html
-|   |-- layanan.html
-|   |-- contoh.html
-|   |-- harga.html
-|   |-- tentang.html
-|   |-- faq.html
-|   |-- kontak.html
+|   |-- assets/
+|   |   |-- css/
+|   |   |-- js/
+|   |   `-- images/
+|   |-- layanan/index.html
+|   |-- contoh/index.html
+|   |-- harga/index.html
+|   |-- tentang/index.html
+|   |-- faq/index.html
+|   |-- kontak/index.html
+|   |-- kebijakan-pengembalian/index.html
+|   |-- teknologi/index.html
+|   |-- teknologi-ajieeb/index.html
+|   |-- redaksi/index.html
+|   |-- .htaccess
+|   |-- favicon.png
 |   |-- robots.txt
 |   |-- sitemap.xml
 |   |-- llms.txt
-|   |-- google38392546284992d2.html
-|   |-- css/
-|   `-- js/
+|   `-- google38392546284992d2.html
 |-- README.md
 `-- CHANGELOG.md
 ```
@@ -66,8 +74,8 @@ AJIEEB/
 ## Pembagian kode
 
 - Setiap file HTML halaman memakai elemen semantik (`header`, `nav`, `main`, `section`, `article`, `footer`), metadata dasar, teks alternatif gambar, dan tautan yang dapat dipahami.
-- `public/css/styles.css` mengelompokkan variabel warna/ukuran, header dan tombol, hero, layanan, portofolio, harga, tentang/FAQ/kontak, lalu breakpoint.
-- `public/js/main.js` menangani navigasi menu pada layar kecil, reveal saat scroll, tahun footer, dan pemuatan tertunda Tawk.to. Tidak ada backend atau framework.
+- `public/assets/css/styles.css` mengelompokkan variabel warna/ukuran, header dan tombol, hero, layanan, portofolio, harga, tentang/FAQ/kontak, lalu breakpoint.
+- `public/assets/js/main.js` menangani navigasi menu pada layar kecil, reveal saat scroll, tahun footer, dan pemuatan tertunda Tawk.to. Tidak ada backend atau framework.
 - Tautan konsultasi menggunakan WhatsApp. Formulir tidak ditampilkan karena belum ada backend penerima pesan.
 
 ## Integrasi yang menunggu konfigurasi

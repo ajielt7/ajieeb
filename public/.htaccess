@@ -1,12 +1,10 @@
+DirectoryIndex index.html
 RewriteEngine On
 
-# Use one canonical address for the homepage.
+# Keep one canonical homepage URL.
 RewriteCond %{THE_REQUEST} \s/+index\.html(?:[?\s]) [NC]
 RewriteRule ^index\.html$ / [R=301,L]
 
-# Redirect existing page URLs so old links and search results keep working.
-RewriteCond %{THE_REQUEST} \s/+((layanan|contoh|harga|tentang|faq|kontak|kebijakan-pengembalian|teknologi|redaksi|teknologi-ajieeb)\.html)(?:[?\s]) [NC]
-RewriteRule ^(layanan|contoh|harga|tentang|faq|kontak|kebijakan-pengembalian|teknologi|redaksi|teknologi-ajieeb)\.html$ /$1/ [R=301,L]
-
-# Serve the existing static HTML files at clean, readable paths.
-RewriteRule ^(layanan|contoh|harga|tentang|faq|kontak|kebijakan-pengembalian|teknologi|redaksi|teknologi-ajieeb)/?$ $1.html [L]
+# Keep clean trailing-slash URLs while preserving links to the old flat files.
+RewriteRule ^(layanan|contoh|harga|tentang|faq|kontak|kebijakan-pengembalian|teknologi|redaksi|teknologi-ajieeb)\.html$ /$1/ [R=301,L,NC]
+RewriteRule ^(layanan|contoh|harga|tentang|faq|kontak|kebijakan-pengembalian|teknologi|redaksi|teknologi-ajieeb)/index\.html$ /$1/ [R=301,L,NC]

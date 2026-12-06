@@ -6,7 +6,7 @@ if (!reduceMotion && "IntersectionObserver" in window) document.documentElement.
 function loadIconFonts() {
   const fontStylesheet = document.createElement("link");
   fontStylesheet.rel = "stylesheet";
-  fontStylesheet.href = "css/icon-fonts.css";
+  fontStylesheet.href = "/assets/css/icon-fonts.css";
   fontStylesheet.onload = () => {
     const families = [
       [".fa-solid", '900 16px "AJIEEB FA Solid"'],

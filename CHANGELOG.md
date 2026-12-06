@@ -4,6 +4,21 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-06 - Menambahkan menu Kontak ke navigasi
+- **Ditambahkan:** tautan `Kontak` pada navbar dan navigasi footer di seluruh halaman utama agar pengunjung bisa menemukan halaman kontak tanpa harus membuka WhatsApp langsung.
+- **Dipertahankan:** tautan WhatsApp tetap tersedia sebagai tombol ajakan utama.
+
+### 2026-12-06 - Mengelompokkan aset frontend
+- **Dipindahkan:** stylesheet, JavaScript, dan gambar dari folder terpisah ke `public/assets/css/`, `public/assets/js/`, dan `public/assets/images/`.
+- **Disesuaikan:** referensi aset di halaman, stylesheet, JavaScript, dokumentasi, dan metadata gambar memakai jalur baru `/assets/`.
+- **Dipertahankan:** URL halaman, canonical, sitemap, favicon PNG root, serta file verifikasi Search Console.
+
+### 2026-12-06 - Merapikan struktur halaman untuk URL kanonis
+- **Diubah:** halaman layanan, contoh, harga, tentang, FAQ, kontak, kebijakan pengembalian, teknologi, teknologi AJIEEB, dan redaksi dipindahkan ke folder masing-masing sebagai `index.html`.
+- **Disesuaikan:** tautan internal dan jalur aset tetap menuju URL publik yang sama; `.htaccess` mengalihkan URL lama `.html` serta alamat `/slug/index.html` ke URL kanonis berslash.
+- **Dipertahankan:** sitemap, robots.txt, favicon, dan file verifikasi Search Console tetap berada di root situs.
+- **Alasan:** struktur sumber lebih mudah dirawat dan URL publik konsisten. Struktur folder membantu pengelolaan; tidak dengan sendirinya menjamin pengindeksan atau peringkat.
+
 ### 2026-12-06 - Menambahkan favicon PNG untuk Google
 - **Ditambahkan:** `public/favicon.png` berukuran persegi 512 × 512 dan tautan PNG pada beranda sebagai format favicon yang tercantum dalam panduan Google; favicon SVG browser tetap dipertahankan.
 
