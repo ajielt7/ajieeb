@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW X7 -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="169333px" height="144639px" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 48480 41050"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .str0 {stroke:#FEFEFE;stroke-width:229.437}
+    .str1 {stroke:#332C2B;stroke-width:229.437}
+    .str2 {stroke:#18352E;stroke-width:229.437}
+    .fil2 {fill:#18352E}
+    .fil1 {fill:url(#id0)}
+    .fil0 {fill:url(#id1)}
+   ]]>
+  </style>
+  <linearGradient id="id0" gradientUnits="userSpaceOnUse" x1="-177.41" y1="13890.7" x2="31135.5" y2="40573.7">
+   <stop offset="0" style="stop-opacity:1; stop-color:#FEFEFE"/>
+   <stop offset="1" style="stop-opacity:1; stop-color:#FEFEFE"/>
+  </linearGradient>
+  <linearGradient id="id1" gradientUnits="userSpaceOnUse" xlink:href="#id0" x1="3333.59" y1="1686.18" x2="49616.1" y2="39363.5">
+  </linearGradient>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <polygon class="fil0 str0" points="48337,137 43736,20536 39135,40935 29777,40930 32477,28961 37078,8562 16167,8551 4613,8545 6514,115 27426,126 "/>
+  <path class="fil1 str1" d="M24660 40927l-6437 -3 -8480 -5 -9619 -12472 1789 -7933 1574 -6977 27347 15 -6174 27375zm-5819 -7281l2892 -12821 -12428 -7 -1329 5893 5347 6932 5518 3z"/>
+  <path class="fil2 str2" d="M1913 20514l-1789 7933 9619 12472 8480 5 6437 3 6174 -27375 -27347 -15 -1574 6977zm6063 6197l1329 -5893 12428 7 -2892 12821 -5518 -3 -5347 -6932z"/>
+  <polygon class="fil2 str2" points="37078,8562 32477,28961 29777,40930 39135,40935 43736,20536 48337,137 27426,126 6514,115 4613,8545 16167,8551 "/>
+ </g>
+</svg>

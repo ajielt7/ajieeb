@@ -4,6 +4,9 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-06 - Memasang favicon AJIEEB
+- **Ditambahkan:** ikon tab browser SVG dari `public/images/ajieeb.svg` pada seluruh halaman situs; beranda memakai path relatif agar tampil saat dibuka langsung dari file lokal.
+
 ### 2026-12-05 - Mengelompokkan logo merek dan produk teknologi
 - **Diubah:** logo beranda menampilkan satu logo per merek tanpa label nama duplikat di bawahnya.
 - **Ditambahkan:** klik Google, GitHub, dan Cloudflare membuka daftar produk masing-masing sebelum artikel; merek dengan satu produk langsung membuka artikel terkait.
