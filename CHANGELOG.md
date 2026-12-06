@@ -4,6 +4,9 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-06 - Memaksa pemuatan CSS beranda versi terbaru
+- **Disesuaikan:** URL stylesheet beranda diberi versi baru agar cache ponsel mengambil aturan grid teknologi dua kolom yang terbaru.
+
 ### 2026-12-06 - Menyamakan warna bilah browser di semua halaman
 - **Disesuaikan:** seluruh halaman memakai `theme-color` hijau pucat agar bilah browser selaras dengan latar AJIEEB.
 
