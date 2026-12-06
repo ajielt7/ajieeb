@@ -4,6 +4,9 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-06 - Menyamakan warna bilah browser di semua halaman
+- **Disesuaikan:** seluruh halaman memakai `theme-color` hijau pucat agar bilah browser selaras dengan latar AJIEEB.
+
 ### 2026-12-06 - Merapikan grid teknologi di layar tablet dan ponsel
 - **Disesuaikan:** logo teknologi berubah menjadi dua kolom pada lebar layar hingga 760 px agar tidak terlalu rapat atau melebar keluar.
 
