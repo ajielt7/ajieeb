@@ -4,6 +4,9 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-06 - Menambah jarak CTA dan gelombang di ponsel
+- **Disesuaikan:** ruang bawah section konsultasi ditambah pada layar sempit agar tombol WhatsApp tidak terasa menempel pada pemisah gelombang footer.
+
 ### 2026-12-06 - Menyamakan brand tanpa sublabel di semua halaman
 - **Diubah:** seluruh navbar utama dan header artikel memakai mark AJIEEB SVG tanpa kotak latar serta tanpa sublabel “AJIZ WEB”.
 - **Disesuaikan:** ukuran mark dan nama brand disejajarkan secara vertikal pada halaman utama, halaman layanan, kontak, dan artikel teknologi/redaksi.
