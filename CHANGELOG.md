@@ -4,6 +4,9 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-06 - Menyamakan footer halaman Teknologi dan Redaksi
+- **Diubah:** footer artikel memakai mark putih transparan tanpa subteks “Ajiz Web”; tautan artikel tetap tersedia.
+
 ### 2026-12-06 - Merapikan brand di footer
 - **Diubah:** subteks “Ajiz Web” dan lingkaran berlatar di footer dihapus; mark AJIEEB kini memakai SVG putih dengan latar transparan di delapan halaman utama.
 

@@ -16,3 +16,10 @@
 /* Shared transparent AJIEEB wordmark for article headers */
 .article-brand{display:flex;align-items:center;gap:9px}
 .article-brand-icon{display:block;width:30px;height:30px;object-fit:contain}
+.article-bottom{padding:24px 0 30px;border-top:0;background:#0e3028;color:#b8d0c2}
+.article-bottom-inner{display:flex;align-items:center;justify-content:space-between;gap:22px}
+.article-bottom .article-bottom-brand{display:inline-flex;align-items:center;gap:10px;color:#f5fff7;font-size:16px;font-weight:850;letter-spacing:.02em;text-decoration:none}
+.article-bottom-mark{display:block;width:42px;height:36px;object-fit:contain;filter:brightness(0) invert(1)}
+.article-bottom nav{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.article-bottom nav a{color:#d5e4dc}
+@media(max-width:680px){.article-bottom-inner{align-items:flex-start;flex-direction:column;gap:15px}.article-bottom nav{gap:12px}}
