@@ -4,6 +4,9 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-06 - Menghapus latar mark logo navbar Kontak
+- **Diubah:** latar, border, dan bayangan pada wadah mark AJIEEB di navbar Kontak dihilangkan agar logo tampil tanpa kotak.
+
 ### 2026-12-06 - Menyamakan halaman Kontak dengan navigasi utama
 - **Diubah:** navbar dan footer Kontak memakai pola, tautan, identitas aktif, dan versi responsif yang sama dengan halaman utama.
 - **Diperjelas:** ikon Kontak memakai SVG inline berukuran konsisten, sehingga tampil tanpa bergantung pada pemuatan font ikon CDN.
