@@ -4,6 +4,9 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-06 - Merapikan brand di footer
+- **Diubah:** subteks “Ajiz Web” dan lingkaran berlatar di footer dihapus; mark AJIEEB kini memakai SVG putih dengan latar transparan di delapan halaman utama.
+
 ### 2026-12-06 - Menghapus latar mark logo navbar Kontak
 - **Diubah:** latar, border, dan bayangan pada wadah mark AJIEEB di navbar Kontak dihilangkan agar logo tampil tanpa kotak.
 

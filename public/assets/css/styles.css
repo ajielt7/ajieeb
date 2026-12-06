@@ -1,4 +1,4 @@
-﻿:root {
+:root {
   color-scheme: light;
   --ink: #18352e;
   --ink-soft: #52675f;
@@ -744,3 +744,5 @@ h2 { font-size: clamp(36px, 4.5vw, 54px); font-weight: 800; line-height: 1.08; }
 @media(max-width:760px){.ajieeb-tech .tech-logo-mark img.tech-logo-google{max-width:190px;max-height:58px}}
 @media(prefers-reduced-motion:reduce){.ajieeb-tech .tech-logo,.ajieeb-tech .tech-logo-mark{transition:none}}
 
+
+.site-footer .footer-brand-mark{display:block;width:46px;height:39px;object-fit:contain;filter:brightness(0) invert(1)}.site-footer .brand-dot{color:#f5fff7}
