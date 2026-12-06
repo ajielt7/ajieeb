@@ -4,6 +4,9 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-06 - Menambahkan favicon PNG untuk Google
+- **Ditambahkan:** `public/favicon.png` berukuran persegi 512 × 512 dan tautan PNG pada beranda sebagai format favicon yang tercantum dalam panduan Google; favicon SVG browser tetap dipertahankan.
+
 ### 2026-12-06 - Memaksa pemuatan CSS beranda versi terbaru
 - **Disesuaikan:** URL stylesheet beranda diberi versi baru agar cache ponsel mengambil aturan grid teknologi dua kolom yang terbaru.
 
