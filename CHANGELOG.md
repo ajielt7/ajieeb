@@ -4,6 +4,10 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-06 - Menyamakan brand tanpa sublabel di semua halaman
+- **Diubah:** seluruh navbar utama dan header artikel memakai mark AJIEEB SVG tanpa kotak latar serta tanpa sublabel “AJIZ WEB”.
+- **Disesuaikan:** ukuran mark dan nama brand disejajarkan secara vertikal pada halaman utama, halaman layanan, kontak, dan artikel teknologi/redaksi.
+
 ### 2026-12-06 - Menyederhanakan brand navbar
 - **Dihapus:** sublabel “AJIZ WEB” dari navbar.
 - **Dirapikan:** mark AJIEEB dan nama brand disejajarkan secara vertikal.

@@ -12,3 +12,7 @@
 .tech-disclosure{margin-top:30px;font-size:14px;color:var(--article-muted)}
 @media(max-width:620px){.tech-product-list{grid-template-columns:1fr}.tech-product-link{min-height:78px;padding:15px}}
 @media(prefers-reduced-motion:reduce){.tech-product-link{transition:none}.tech-product-link:hover{transform:none}}
+
+/* Shared transparent AJIEEB wordmark for article headers */
+.article-brand{display:flex;align-items:center;gap:9px}
+.article-brand-icon{display:block;width:30px;height:30px;object-fit:contain}
