@@ -4,6 +4,17 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-06 - Menyederhanakan brand navbar
+- **Dihapus:** sublabel “AJIZ WEB” dari navbar.
+- **Dirapikan:** mark AJIEEB dan nama brand disejajarkan secara vertikal.
+
+### 2026-12-06 - Menampilkan mark navbar tanpa kotak latar
+- **Diubah:** latar dan bayangan kotak mark di navbar dihilangkan; logo SVG tampil langsung dengan ruang ukuran yang cukup.
+
+### 2026-12-06 - Menyamakan mark AJIEEB pada navbar
+- **Diubah:** huruf “A.” di navbar beranda dan halaman kontak diganti dengan mark AJIEEB SVG yang sama dengan favicon.
+- **Disesuaikan:** ukuran mark mengikuti kotak brand yang sudah ada agar tetap terbaca di layar kecil.
+
 ### 2026-12-06 - Memasang favicon AJIEEB
 - **Ditambahkan:** ikon tab browser SVG dari `public/images/ajieeb.svg` pada seluruh halaman situs; beranda memakai path relatif agar tampil saat dibuka langsung dari file lokal.
 
