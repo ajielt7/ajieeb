@@ -4,6 +4,22 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-05 - Mengelompokkan logo merek dan produk teknologi
+- **Diubah:** logo beranda menampilkan satu logo per merek tanpa label nama duplikat di bawahnya.
+- **Ditambahkan:** klik Google, GitHub, dan Cloudflare membuka daftar produk masing-masing sebelum artikel; merek dengan satu produk langsung membuka artikel terkait.
+- **Diperbaiki:** katalog produk memiliki tautan yang tetap bekerja saat preview lokal dan saat dipublikasikan.
+- **Diterapkan:** logo lokal HTML5, JavaScript, CSS, dan InfinityFree pada grid teknologi beranda; ukuran ikon diseragamkan dan alt text disediakan.
+- **Disesuaikan:** logo Google diperbesar dan grid desktop menjadi empat kolom agar sepuluh merek tersusun dalam tiga baris.
+- **Dirapikan:** area grid diperlebar dan dua logo pada baris terakhir diposisikan di tengah.
+
+### 2026-12-05 - Mendukung preview beranda dari file lokal
+- **Diperbaiki:** path stylesheet, JavaScript ikon, gambar teknologi, dan tautan artikel pada beranda memakai path relatif agar dapat dibuka dari `public/index.html` tanpa server lokal sekaligus tetap berfungsi pada root domain.
+
+### 2026-12-05 - Menyusun logo teknologi di beranda
+- **Diubah:** daftar teknologi di beranda menjadi grid logo tanpa kartu, mengikuti referensi visual dan tetap responsif.
+- **Ditambahkan:** logo lokal Cloudflare, GitHub, Firebase, Netlify, tawk.to, WhatsApp, Google Cloud, dan ikon Google; label nama tetap terlihat agar tiap layanan jelas.
+- **Dijaga:** HTML, JavaScript, CSS, dan InfinityFree memakai wordmark teks saat file logo khusus tidak tersedia.
+
 ### 2026-12-05 - Menyelaraskan daftar teknologi AJIEEB
 - **Diperbarui:** beranda, katalog, dan artikel kini memuat 16 teknologi yang diberikan pengguna: HTML, JS, CSS, InfinityFree, GitHub, Cloudflare, Google Firebase, Netlify, Tawk.to, WhatsApp, Google Cloud Console, Google Rich Results, Google Analytics, Google Search Console, Cloudflare Analytics, dan GitHub Actions.
 - **Dihapus dari daftar teknologi:** Unsplash dan Font Awesome karena hanya dipakai sebagai aset sementara.
