@@ -4,6 +4,9 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-06 - Merapikan grid teknologi di layar tablet dan ponsel
+- **Disesuaikan:** logo teknologi berubah menjadi dua kolom pada lebar layar hingga 760 px agar tidak terlalu rapat atau melebar keluar.
+
 ### 2026-12-06 - Menambah jarak CTA dan gelombang di ponsel
 - **Disesuaikan:** ruang bawah section konsultasi ditambah pada layar sempit agar tombol WhatsApp tidak terasa menempel pada pemisah gelombang footer.
 
