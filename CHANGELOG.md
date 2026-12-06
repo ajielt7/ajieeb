@@ -4,6 +4,11 @@ Semua perubahan proyek yang bermakna dicatat di sini secara kronologis. Perubaha
 
 ## Unreleased
 
+### 2026-12-06 - Menyamakan halaman Kontak dengan navigasi utama
+- **Diubah:** navbar dan footer Kontak memakai pola, tautan, identitas aktif, dan versi responsif yang sama dengan halaman utama.
+- **Diperjelas:** ikon Kontak memakai SVG inline berukuran konsisten, sehingga tampil tanpa bergantung pada pemuatan font ikon CDN.
+- **Dipastikan:** menu Kontak tersedia di navigasi utama dan footer seluruh halaman pemasaran; halaman artikel teknologi/redaksi juga menautkan Kontak.
+
 ### 2026-12-06 - Menambahkan menu Kontak ke navigasi
 - **Ditambahkan:** tautan `Kontak` pada navbar dan navigasi footer di seluruh halaman utama agar pengunjung bisa menemukan halaman kontak tanpa harus membuka WhatsApp langsung.
 - **Dipertahankan:** tautan WhatsApp tetap tersedia sebagai tombol ajakan utama.

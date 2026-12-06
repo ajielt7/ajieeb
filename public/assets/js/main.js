@@ -4,6 +4,7 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
 if (!reduceMotion && "IntersectionObserver" in window) document.documentElement.classList.add("js");
 
 function loadIconFonts() {
+  if (!document.querySelector(".fa-solid, .fa-regular, .fa-brands")) return;
   const fontStylesheet = document.createElement("link");
   fontStylesheet.rel = "stylesheet";
   fontStylesheet.href = "/assets/css/icon-fonts.css";
